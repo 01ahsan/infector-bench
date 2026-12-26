@@ -15,16 +15,13 @@ likely they are to have infected it.
 ## Install
 
 ```bash
-pip install infectorbench      # not yet released; see "From source" below
-```
-
-From source:
-
-```bash
 git clone https://github.com/01ahsan/infector-bench
 cd infector-bench
 pip install -e .
 ```
+
+A PyPI release will follow; until then install from source as above. The
+optional `[test]` extra adds pytest.
 
 ## Use it
 
