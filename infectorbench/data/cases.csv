@@ -1,0 +1,1427 @@
+tree,disease,case,parent,onset,day,exact,age,sex,context
+are.2014.mers.1.01,MERS,III-A,,3/29,735321.0,True,45,male,
+are.2014.mers.1.01,MERS,III-C,III-A,4/10,735333.0,True,,,hospital
+are.2014.mers.1.01,MERS,III-D,III-A,4/11,735334.0,True,,,hospital
+are.2014.mers.1.01,MERS,III-E,III-A,4/9,735332.0,True,,,hospital
+are.2014.mers.1.01,MERS,III-F,III-A,4/10,735333.0,True,,,hospital
+are.2014.mers.1.01,MERS,III-L,III-A,4/10,735333.0,True,,,hospital
+are.2014.mers.1.01,MERS,III-Q,III-A,4/12,735335.0,True,74,female,"hospital, probable"
+are.2014.mers.1.01,MERS,III-R,III-Q,4/15,735338.0,True,,,"family, shared hospital room"
+are.2014.mers.1.01,MERS,III-T,III-S,4/26,735349.0,True,,,hospital
+arg.1995.htv.1.00,Hantavirus,A,I,10/12,728578.0,True,,,Healthcare worker
+arg.1995.htv.1.00,Hantavirus,B,I,10/13,728579.0,True,,,Mother
+arg.1995.htv.1.00,Hantavirus,C,A,11/8,728605.0,True,,,Spouse
+arg.1995.htv.1.00,Hantavirus,D,C,12/5,728632.0,True,,,Healthcare worker
+arg.1995.htv.1.00,Hantavirus,E,C,11/28,728625.0,True,,,Friend
+arg.1995.htv.1.00,Hantavirus,F,B,11/7,728604.0,True,,,Healthcare worker
+arg.1995.htv.1.00,Hantavirus,H,L,11/4,728601.0,True,,,"Sister of I, shared car with L"
+arg.1995.htv.1.00,Hantavirus,I,,9/22,728558.0,True,,,Index
+arg.1995.htv.1.00,Hantavirus,J,L,10/31,728597.0,True,,,"Brother in law of I, shared car with L"
+arg.1995.htv.1.00,Hantavirus,L,I,10/21,728587.0,True,,,Housekeeper
+arg.1995.htv.1.00,Hantavirus,M,H,11/28,728625.0,True,,,"Daughter, shared car with L, J, and H"
+arg.1995.htv.1.00,Hantavirus,N.,P,11/8,728605.0,True,,,Hospital night receptionist
+arg.1995.htv.1.00,Hantavirus,O,Q,11/7,728604.0,True,,,Hospital visitor
+arg.1995.htv.1.00,Hantavirus,P,I,10/13,728579.0,True,,,Hospital visitor
+arg.1995.htv.1.00,Hantavirus,Q,I,10/22,728588.0,True,,,Hospital visitor
+aus.2000.meas.2.00,Measles,Case 2,,4/6,730216.0,True,33,female,
+aus.2000.meas.2.00,Measles,Case 4,Case 2,4/17,730227.0,True,37,male,
+aus.2000.meas.2.00,Measles,Case 6,Case 4,4/28,730238.0,True,3,female,
+aus.2000.meas.2.00,Measles,Case 7,Case 4,4/28,730238.0,True,32,female,
+aus.2010.meas.1.00,Measles,P1,,8/1,733985.0,True,11,female,
+aus.2010.meas.1.00,Measles,P2,P1,8/10,733994.0,True,25,male,Same flight as P1
+aus.2010.meas.1.00,Measles,P3,P1,8/15,733999.0,True,36,male,Same flight as P1
+aus.2010.meas.1.00,Measles,P4,P1,8/13,733997.0,True,29,male,Same flight as P1
+aus.2010.meas.1.00,Measles,P5,P6,8/27,734011.0,True,32,female,"Hospital staff, cared for P6"
+aus.2010.meas.1.00,Measles,P6,P1,8/10,733994.0,True,38,female,Same flight as P1
+aus.2010.meas.1.00,Measles,P7,P6,9/2,734017.0,True,42,female,"Hospital staff, in ER same time as P6"
+aus.2010.meas.1.00,Measles,P8,P7,9/17,734032.0,True,34,female,In ER same time as P7
+aus.2010.meas.1.00,Measles,P9,P7,9/17,734032.0,True,62,male,At general practice clinic same time as P7
+bgd.2004.nph.1.00,Nipah virus,A,,2/19,731630.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,AA,F,3/30,731670.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,B,A,3/6,731646.0,True,,,Aunt of A
+bgd.2004.nph.1.00,Nipah virus,BB,F,3/31,731671.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,C,A,3/9,731649.0,True,,,Neighbor of A
+bgd.2004.nph.1.00,Nipah virus,CC,F,3/31,731671.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,D,A,3/4,731644.0,True,,,Mother of A
+bgd.2004.nph.1.00,Nipah virus,DD,F,3/31,731671.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,E,A,3/16,731656.0,True,,,Son of A
+bgd.2004.nph.1.00,Nipah virus,EE,F,3/31,731671.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,F,B,3/20,731660.0,True,,,Brother of B & local religious leader
+bgd.2004.nph.1.00,Nipah virus,FF,F,3/31,731671.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,G,F,3/30,731670.0,True,,,Follower of F
+bgd.2004.nph.1.00,Nipah virus,GG,EE,4/14,731685.0,True,,,Shared hospital bed with EE
+bgd.2004.nph.1.00,Nipah virus,H,G,4/12,731683.0,True,,,Physically supported G
+bgd.2004.nph.1.00,Nipah virus,HH,EE,4/15,731686.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,I,G,4/14,731685.0,True,,,Rickshaw driver who transported G to hospital
+bgd.2004.nph.1.00,Nipah virus,J,G,4/13,731684.0,True,,,Father of G
+bgd.2004.nph.1.00,Nipah virus,JJ,F,4/2,731673.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,K,G,4/13,731684.0,True,,,Sister-in-law to G
+bgd.2004.nph.1.00,Nipah virus,M,F,3/24,731664.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,N.,F,3/24,731664.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,O,F,3/26,731666.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,P,F,3/29,731669.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,Q,F,3/30,731670.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,R,F,4/1,731672.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,S,F,4/1,731672.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,T,F,3/30,731670.0,True,,,Brother of F
+bgd.2004.nph.1.00,Nipah virus,U,F,4/4,731675.0,True,,,Brother of F
+bgd.2004.nph.1.00,Nipah virus,V,F,4/3,731674.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,W,F,4/1,731672.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,X,F,4/2,731673.0,True,,,
+bgd.2004.nph.1.00,Nipah virus,Y.,F,3/30,731670.0,True,,,Daughter of F
+bgd.2004.nph.1.00,Nipah virus,Z,F,4/1,731672.0,True,,,Son-in-law of F
+chn.1946.plg.1.00,Pneumonic plague,P1,,2/26,710453.0,True,unknown,male,
+chn.1946.plg.1.00,Pneumonic plague,P10,P4,3/8,710463.0,True,63,female,
+chn.1946.plg.1.00,Pneumonic plague,P11,P5,3/8,710463.0,True,27,female,
+chn.1946.plg.1.00,Pneumonic plague,P12,P5,3/9,710464.0,True,19,male,
+chn.1946.plg.1.00,Pneumonic plague,P13,P8,3/10,710465.0,True,39,male,
+chn.1946.plg.1.00,Pneumonic plague,P14,P11,3/10,710465.0,True,42,male,
+chn.1946.plg.1.00,Pneumonic plague,P15,P7,3/11,710466.0,True,7,male,
+chn.1946.plg.1.00,Pneumonic plague,P16,P8,3/11,710466.0,True,53,male,
+chn.1946.plg.1.00,Pneumonic plague,P17,P7,3/12,710467.0,True,85,male,
+chn.1946.plg.1.00,Pneumonic plague,P18,P7,3/12,710467.0,True,34,female,
+chn.1946.plg.1.00,Pneumonic plague,P19,P7,3/12,710467.0,True,unknown,male,
+chn.1946.plg.1.00,Pneumonic plague,P2,P1,3/2,710457.0,True,55,male,
+chn.1946.plg.1.00,Pneumonic plague,P20,P7,3/13,710468.0,True,14,male,
+chn.1946.plg.1.00,Pneumonic plague,P21,P7,3/13,710468.0,True,28,male,
+chn.1946.plg.1.00,Pneumonic plague,P22,P12,3/13,710468.0,True,59,male,
+chn.1946.plg.1.00,Pneumonic plague,P23,P10,3/13,710468.0,True,23,female,
+chn.1946.plg.1.00,Pneumonic plague,P24,P10,3/13,710468.0,True,7,female,
+chn.1946.plg.1.00,Pneumonic plague,P25,P2,3/14,710469.0,True,unknown,male,
+chn.1946.plg.1.00,Pneumonic plague,P26,P7,3/14,710469.0,True,35,female,
+chn.1946.plg.1.00,Pneumonic plague,P27,P12,3/14,710469.0,True,19,male,
+chn.1946.plg.1.00,Pneumonic plague,P28,P22,3/15,710470.0,True,3,male,
+chn.1946.plg.1.00,Pneumonic plague,P29,P14,3/15,710470.0,True,4,female,
+chn.1946.plg.1.00,Pneumonic plague,P3,P1,3/2,710457.0,True,21,male,
+chn.1946.plg.1.00,Pneumonic plague,P30,P14,3/15,710470.0,True,38,female,
+chn.1946.plg.1.00,Pneumonic plague,P31,P22,3/16,710471.0,True,40,female,
+chn.1946.plg.1.00,Pneumonic plague,P32,P22,3/17,710472.0,True,8,female,
+chn.1946.plg.1.00,Pneumonic plague,P33,P26,3/18,710473.0,True,2,female,
+chn.1946.plg.1.00,Pneumonic plague,P34,P27,3/19,710474.0,True,35,male,
+chn.1946.plg.1.00,Pneumonic plague,P35,P27,3/20,710475.0,True,29,male,
+chn.1946.plg.1.00,Pneumonic plague,P36,P34,3/24,710479.0,True,34,female,
+chn.1946.plg.1.00,Pneumonic plague,P38,P34,3/25,710480.0,True,7,male,
+chn.1946.plg.1.00,Pneumonic plague,P4,P1,3/2,710457.0,True,26,male,
+chn.1946.plg.1.00,Pneumonic plague,P40,P35,4/2,710488.0,True,unknown,Unknown sex,
+chn.1946.plg.1.00,Pneumonic plague,P5,P1,3/4,710459.0,True,29,male,
+chn.1946.plg.1.00,Pneumonic plague,P6,P1,3/7,710462.0,True,unknown,male,
+chn.1946.plg.1.00,Pneumonic plague,P7,P2,3/7,710462.0,True,35,male,
+chn.1946.plg.1.00,Pneumonic plague,P8,P5,3/7,710462.0,True,35,female,
+chn.1946.plg.1.00,Pneumonic plague,P9,P2,3/8,710463.0,True,45,female,
+chn.2009.flu.1.00,"H1N1, H3N2",P1,,8/31,733650.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P10,P5,9/3,733653.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P11,P2,9/4,733654.0,True,,,Building 2
+chn.2009.flu.1.00,"H1N1, H3N2",P12,P2,9/4,733654.0,True,,,Building 2
+chn.2009.flu.1.00,"H1N1, H3N2",P13,P5,9/4,733654.0,True,,,Building 2
+chn.2009.flu.1.00,"H1N1, H3N2",P14,P5,9/4,733654.0,True,,,Building 2
+chn.2009.flu.1.00,"H1N1, H3N2",P15,P1,9/4,733654.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P16,P2,9/4,733654.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P17,P3,9/4,733654.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P18,P3,9/4,733654.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P19,P4,9/4,733654.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P2,P1,9/2,733652.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P20,P5,9/4,733654.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P21,P5,9/4,733654.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P22,P1,9/4,733654.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P23,P2,9/4,733654.0,True,,,Clinic
+chn.2009.flu.1.00,"H1N1, H3N2",P24,P5,9/4,733654.0,True,,,Clinic
+chn.2009.flu.1.00,"H1N1, H3N2",P25,P12,9/5,733655.0,True,,,Building 2
+chn.2009.flu.1.00,"H1N1, H3N2",P26,P14,9/5,733655.0,True,,,Building 2
+chn.2009.flu.1.00,"H1N1, H3N2",P27,P15,9/5,733655.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P28,P16,9/5,733655.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P29,P18,9/5,733655.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P3,P1,9/2,733652.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P30,P19,9/5,733655.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P31,P20,9/5,733655.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P32,P21,9/5,733655.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P33,P21,9/5,733655.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P34,P13,9/6,733656.0,True,,,Building 2
+chn.2009.flu.1.00,"H1N1, H3N2",P35,P16,9/6,733656.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P36,P19,9/6,733656.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P37,P24,9/6,733656.0,True,,,Clinic
+chn.2009.flu.1.00,"H1N1, H3N2",P38,P32,9/7,733657.0,True,,,Clinic
+chn.2009.flu.1.00,"H1N1, H3N2",P39,P34,9/9,733659.0,True,,,Building 2
+chn.2009.flu.1.00,"H1N1, H3N2",P4,P1,9/2,733652.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P40,P39,9/10,733660.0,True,,,Building 2
+chn.2009.flu.1.00,"H1N1, H3N2",P5,P1,9/2,733652.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P6,P2,9/3,733653.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P7,P2,9/3,733653.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P8,P4,9/3,733653.0,True,,,Building 1
+chn.2009.flu.1.00,"H1N1, H3N2",P9,P5,9/3,733653.0,True,,,Building 1
+chn.2011.hepa.1.00,Hepatitis A,P1,,0,0.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P10,P4,79,79.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P11,P4,77,77.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P12,P4,87,87.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P13,P11,83,83.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P14,P7,71,71.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P15,P7,75,75.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P16,P7,75,75.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P17,P16,77,77.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P18,P15,81,81.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P19,P18,83,83.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P2,P1,13,13.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P20,P19,87,87.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P21,P17,81,81.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P22,P17,80,80.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P23,P14,74,74.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P24,P14,81,81.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P25,P23,79,79.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P26,P23,85,85.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P27,P25,89,89.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P28,P8,78,78.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P29,P28,90,90.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P3,P1,20,20.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P30,P8,80,80.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P31,P8,80,80.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P32,P8,80,80.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P4,P1,67,67.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P5,P2,31,31.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P6,P3,57,57.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P7,P2,65,65.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P8,P2,71,71.0,True,,,
+chn.2011.hepa.1.00,Hepatitis A,P9,P6,90,90.0,True,,,
+chn.2013.flu.1.00,H7N9,P1,,3/8,734935.0,True,60,male,Bought quails between 3/1 and 3/4
+chn.2013.flu.1.00,H7N9,P2,P1,3/21,734948.0,True,32,male,"Provided bedside care for her father, P1"
+chn.2015.flu.1.00,H7N9,P1,,2/16,735645.0,True,49,male,Purchased and fed two chickens at home
+chn.2015.flu.1.00,H7N9,P2,P1,2/24,735653.0,True,57,male,Shared hospital room with index
+chn.2019.covid.1.00,COVID-19,P1,,12/20,737413.0,True,61,male,wet market
+chn.2019.covid.1.00,COVID-19,P2,P1,12/25,737418.0,True,57,female,
+chn.2019.covid.1.00,COVID-19,P3,P1,12/29,737422.0,True,31,female,
+chn.2019.covid.1.01,COVID-19,P1,,12/27,737420.0,True,62,female,
+chn.2019.covid.1.01,COVID-19,P2,P1,1/3,737427.0,True,64,male,
+chn.2020.covid.1.00,COVID-19,A,,1/24,737448.0,True,39,male,
+chn.2020.covid.1.00,COVID-19,B1,A,1/24,737448.0,True,38,male,mahjong party
+chn.2020.covid.1.00,COVID-19,B2,A,1/25,737449.0,True,38,male,mahjong party
+chn.2020.covid.1.00,COVID-19,B3,A,1/25,737449.0,True,38,male,mahjong party
+chn.2020.covid.1.00,COVID-19,B4,A,1/30,737454.0,True,38,female,mahjong party
+chn.2020.covid.1.00,COVID-19,C2,B1,2/9,737464.0,True,,,colleague
+chn.2020.covid.1.00,COVID-19,C4,B2,1/28,737452.0,True,,,wife
+chn.2020.covid.1.00,COVID-19,C5,B2,1/29,737453.0,True,,,father in law
+chn.2020.covid.1.00,COVID-19,C6,B2,1/26,737450.0,True,,,mother in law
+chn.2020.covid.10.00,COVID-19,P20,,1/20,737444.0,True,73,male,travel from Wuhan
+chn.2020.covid.10.00,COVID-19,P67,P20,1/24,737448.0,True,66,female,household
+chn.2020.covid.10.00,COVID-19,P68,P20,1/24,737448.0,True,49,male,household
+chn.2020.covid.10.00,COVID-19,P69,P20,1/22,737446.0,True,49,female,household
+chn.2020.covid.11.00,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.00,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.00,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.01,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.01,COVID-19,P2,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.01,COVID-19,P3,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.01,COVID-19,P4,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.02,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.02,COVID-19,P10,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.02,COVID-19,P11,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.02,COVID-19,P12,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.02,COVID-19,P2,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.02,COVID-19,P3,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.02,COVID-19,P4,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.02,COVID-19,P5,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.02,COVID-19,P6,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.02,COVID-19,P7,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.02,COVID-19,P8,P7,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.02,COVID-19,P9,P7,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.03,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.03,COVID-19,P2,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.03,COVID-19,P3,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.04,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.04,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.05,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.07,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.08,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.08,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.08,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.09,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.09,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.11,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.11,COVID-19,P3,P2,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.12,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.13,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.14,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.15,COVID-19,P2,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.16,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.16,COVID-19,P10,P8,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.16,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.16,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.16,COVID-19,P4,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.16,COVID-19,P5,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.16,COVID-19,P6,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.16,COVID-19,P7,P6,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.16,COVID-19,P8,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.16,COVID-19,P9,P8,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.17,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.17,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.17,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.19,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.19,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.23,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.23,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.23,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.24,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.25,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.25,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.26,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.26,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.26,COVID-19,P3,P2,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.26,COVID-19,P4,P2,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.26,COVID-19,P5,P2,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.27,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.27,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.27,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.27,COVID-19,P4,P3,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.27,COVID-19,P5,P3,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.27,COVID-19,P6,P3,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.28,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.28,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.28,COVID-19,P4,P3,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.28,COVID-19,P5,P3,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.28,COVID-19,P6,P3,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.28,COVID-19,P7,P3,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.28,COVID-19,P8,P7,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.28,COVID-19,P9,P3,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.29,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.29,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.29,COVID-19,P4,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.30,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.30,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.31,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.31,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.31,COVID-19,P4,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.32,COVID-19,P3,P2,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.33,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.33,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.33,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.34,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.34,COVID-19,P2,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.34,COVID-19,P3,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.34,COVID-19,P4,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.35,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.35,COVID-19,P2,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.36,COVID-19,P2,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.37,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.37,COVID-19,P2,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.37,COVID-19,P3,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.38,COVID-19,P2,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.39,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.39,COVID-19,P2,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.39,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.39,COVID-19,P4,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.39,COVID-19,P5,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.39,COVID-19,P6,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.40,COVID-19,P2,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.40,COVID-19,P3,P1,after 1/23,737447.0,False,,,household
+chn.2020.covid.11.41,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.41,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.42,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.42,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.42,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.42,COVID-19,P4,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.43,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.43,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.43,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.44,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.45,COVID-19,P1,,after 1/23,737447.0,False,,,
+chn.2020.covid.11.45,COVID-19,P2,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.45,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.45,COVID-19,P4,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.45,COVID-19,P5,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.11.46,COVID-19,P3,P1,after 1/23,737447.0,False,,,non-household
+chn.2020.covid.13.00,COVID-19,R1,P13,1/30,737454.0,True,64,female,household
+chn.2020.covid.15.00,COVID-19,P1,,1/25,737449.0,True,,,
+chn.2020.covid.15.01,COVID-19,P2,P1,1/28,737452.0,True,,,dinner & karaoke
+chn.2020.covid.15.02,COVID-19,P1,,1/22,737446.0,True,,female,
+chn.2020.covid.16.00,COVID-19,P2,P1,1/17,737441.0,True,,male,business meeting
+chn.2020.covid.16.00,COVID-19,P3,P1,1/19,737443.0,True,,female,business meeting
+chn.2020.covid.16.00,COVID-19,P4,P2,1/21,737445.0,True,,,dinner
+chn.2020.covid.16.01,COVID-19,P2,P1,1/17,737441.0,True,,,received Wuhan guests
+chn.2020.covid.19.00,COVID-19,P1,P0,2/6,737461.0,True,41,male,contact with relative
+chn.2020.covid.19.00,COVID-19,P2,P1,2/11,737466.0,True,41,female,"household, wife"
+chn.2020.covid.19.00,COVID-19,P4,P1,2/9,737464.0,True,42,female,"household, sister-in-law"
+chn.2020.covid.19.00,COVID-19,P5,P1,2/10,737465.0,True,64,female,"household, mother-in-law"
+chn.2020.covid.19.00,COVID-19,P6,P1,2/9,737464.0,True,66,male,"household, father-in-law"
+chn.2020.covid.2.00,COVID-19,Case 1,,1/1,737425.0,True,46,female,
+chn.2020.covid.2.00,COVID-19,Case 2,Case 1,1/8,737432.0,True,33,male,worked in same ward
+chn.2020.covid.2.00,COVID-19,Case 3,Case 1,1/8,737432.0,True,54,female,worked in same ward
+chn.2020.covid.2.00,COVID-19,Case 4,Case 1,1/18,737442.0,True,31,female,worked in same ward
+chn.2020.covid.2.00,COVID-19,Case 5,Case 3,1/10,737434.0,True,59,male,household
+chn.2020.covid.2.00,COVID-19,Case 6,Case 3,1/13,737437.0,True,29,female,household
+chn.2020.covid.4.00,COVID-19,P2,P1,1/23,737447.0,True,,,relative
+chn.2020.covid.4.00,COVID-19,P3,P1,1/26,737450.0,True,,,relative
+chn.2020.covid.4.00,COVID-19,P4,P1,1/25,737449.0,True,,,relative
+chn.2020.covid.4.00,COVID-19,P5,P1,1/25,737449.0,True,,,relative
+chn.2020.covid.4.00,COVID-19,P6,P1,1/17,737441.0,True,,,relative
+chn.2020.covid.5.00,COVID-19,Person A,Person W,1/10,737434.0,True,29,male,dinner
+chn.2020.covid.5.00,COVID-19,Person D,Person W,1/12,737436.0,True,42,male,dinner
+chn.2020.covid.5.00,COVID-19,Person W,,1/8,737432.0,True,45,male,
+chn.2020.covid.7.00,COVID-19,A,,2/7,737462.0,True,51,male,
+chn.2020.covid.7.00,COVID-19,C,A,2/9,737464.0,True,64,female,household
+chn.2020.covid.7.00,COVID-19,D,A,2/9,737464.0,True,42,female,household
+chn.2020.covid.8.00,COVID-19,P2,P1,2/5,737460.0,True,49,male,household
+chn.2020.covid.8.00,COVID-19,P3,P1,2/7,737462.0,True,76,male,household
+chn.2020.covid.8.00,COVID-19,P4,P1,2/9,737464.0,True,77,female,household
+chn.2020.covid.8.00,COVID-19,P5,P1,2/6,737461.0,True,31,female,dinner/party
+chn.2020.covid.8.00,COVID-19,P6,P1,2/11,737466.0,True,31,male,dinner/party
+chn.2020.covid.8.00,COVID-19,P7,P1,2/9,737464.0,True,9,male,dinner/party
+chn.2020.covid.8.00,COVID-19,P8,P1,2/13,737468.0,True,54,female,dinner/party
+chn.2020.covid.8.01,COVID-19,P17,P2,1/26,737450.0,True,,,colleague
+chn.2020.covid.8.01,COVID-19,P2,,1/15,737439.0,True,,,
+chn.2020.covid.8.01,COVID-19,P20,P2,1/26,737450.0,True,,,colleague
+chn.2020.covid.8.01,COVID-19,P22,P2,1/20,737444.0,True,,,colleague
+chn.2020.covid.8.01,COVID-19,P5,P2,1/17,737441.0,True,,,colleague
+chn.2020.covid.8.01,COVID-19,P6,P2,1/19,737443.0,True,,,colleague
+chn.2020.covid.8.01,COVID-19,P62,P2,1/29,737453.0,True,,,colleague
+chn.2020.covid.9.00,COVID-19,P1,P0,1/23,737447.0,True,45,female,household
+chn.2020.covid.9.00,COVID-19,P3,P0,1/22,737446.0,True,32,male,dinner
+chn.2020.covid.9.00,COVID-19,P4,P3,1/26,737450.0,True,,female,household
+cog.2005.ebv.1.00,Ebola,N1,,4/18,732054.0,True,36,male,
+cog.2005.ebv.1.00,Ebola,N12,N8,5/18,732084.0,True,37,male,
+cog.2005.ebv.1.00,Ebola,N3,N1,4/28,732064.0,True,41,male,
+cog.2005.ebv.1.00,Ebola,N5,N1,5/2,732068.0,True,44,male,
+cog.2005.ebv.1.00,Ebola,N6,N1,5/3,732069.0,True,33,male,
+cog.2005.ebv.1.00,Ebola,N7,N1,5/5,732071.0,True,25,male,
+cog.2005.ebv.1.00,Ebola,N8,N1,5/6,732072.0,True,31,female,
+cog.2005.ebv.1.00,Ebola,N9,N6,5/6,732072.0,True,57,female,
+cog.2005.ebv.1.01,Ebola,N10,N2,5/7,732073.0,True,44,male,
+cog.2005.ebv.1.01,Ebola,N11,N2,5/8,732074.0,True,47,male,
+cog.2005.ebv.1.01,Ebola,N2,,4/2,732038.0,True,27,male,
+cog.2005.ebv.1.01,Ebola,N4,N2,4/3,732039.0,True,16,male,
+deu.2020.covid.1.00,COVID-19,P0,,1/20,737444.0,True,,female,parents visited from Wuhan
+deu.2020.covid.1.00,COVID-19,P1,P0,1/23,737447.0,True,,,meeting
+deu.2020.covid.1.00,COVID-19,P10,P7,1/30,737454.0,True,,,meeting
+deu.2020.covid.1.00,COVID-19,P11,P5,1/27,737451.0,True,,,household
+deu.2020.covid.1.00,COVID-19,P12,P3,diagnosed 1/30,737454.0,True,,,meeting
+deu.2020.covid.1.00,COVID-19,P13,P0,1/27,737451.0,True,,,colleague
+deu.2020.covid.1.00,COVID-19,P14,P7,2/3,737458.0,True,,,household
+deu.2020.covid.1.00,COVID-19,P16,P7,2/4,737459.0,True,,,meeting
+deu.2020.covid.1.00,COVID-19,P2,P0,1/25,737449.0,True,,,unknown
+deu.2020.covid.1.00,COVID-19,P3,P1,1/25,737449.0,True,,,shared computer
+deu.2020.covid.1.00,COVID-19,P4,P0,1/24,737448.0,True,,,multiple contact times
+deu.2020.covid.1.00,COVID-19,P5,P4,1/24,737448.0,True,,,"canteen visit, sitting back to back"
+deu.2020.covid.1.00,COVID-19,P6,P5,1/29,737453.0,True,,,household
+deu.2020.covid.1.00,COVID-19,P7,P5,1/28,737452.0,True,,,meeting
+deu.2020.covid.1.00,COVID-19,P8,P5,1/28,737452.0,True,,,meetings
+deu.2020.covid.1.00,COVID-19,P9,P11,1/31,737455.0,True,,,household
+deu.2020.covid.3.00,COVID-19,P1,,2/22,737477.0,True,57,male,
+deu.2020.covid.3.00,COVID-19,P10,P1,2/24,737479.0,True,49,female,
+deu.2020.covid.3.00,COVID-19,P12,P1,2/23,737478.0,True,33,female,
+deu.2020.covid.3.00,COVID-19,P13,P1,2/23,737478.0,True,40,male,
+deu.2020.covid.3.00,COVID-19,P14,P1,2/23,737478.0,True,45,female,
+deu.2020.covid.3.00,COVID-19,P2,P1,2/25,737480.0,True,58,female,dinner & taxi
+deu.2020.covid.3.00,COVID-19,P23,P5,3/13,737497.0,True,46,female,household
+deu.2020.covid.3.00,COVID-19,P25,P8,2/27,737482.0,True,43,female,household
+deu.2020.covid.3.00,COVID-19,P27,P8,2/25,737480.0,True,14,male,
+deu.2020.covid.3.00,COVID-19,P28,P13,3/1,737485.0,True,11,female,household
+deu.2020.covid.3.00,COVID-19,P4,P1,2/24,737479.0,True,60,male,dinner
+deu.2020.covid.3.00,COVID-19,P5,P1,2/28,737483.0,True,50,male,dinner
+deu.2020.covid.3.00,COVID-19,P7,P1,2/24,737479.0,True,61,male,
+deu.2020.covid.3.00,COVID-19,P8,P1,2/24,737479.0,True,45,male,
+fra.2013.mers.1.00,MERS,P1,,4/22,734980.0,True,64,male,travel from UAE
+fra.2013.mers.1.00,MERS,P2,P1,5/8,734996.0,True,51,male,shared hospital room
+fra.2020.covid.1.00,COVID-19,P1,,1/24,737448.0,True,,male,returning from Singapore business trip
+fra.2020.covid.1.00,COVID-19,P10,P1,1/31,737455.0,True,,,
+fra.2020.covid.1.00,COVID-19,P11,P1,1/29,737453.0,True,,,
+fra.2020.covid.1.00,COVID-19,P12,P1,2/3,737458.0,True,,,
+fra.2020.covid.1.00,COVID-19,P13,P2,2/12,737467.0,True,,,stayed in chalet
+fra.2020.covid.1.00,COVID-19,P2,P1,1/30,737454.0,True,,,stayed in chalet
+fra.2020.covid.1.00,COVID-19,P6,P1,1/31,737455.0,True,9,male,
+fra.2020.covid.1.00,COVID-19,P7,P1,1/27,737451.0,True,,,
+fra.2020.covid.1.00,COVID-19,P8,P1,1/29,737453.0,True,,,
+fra.2020.covid.1.00,COVID-19,P9,P1,1/29,737453.0,True,,,
+gbr.2009.flu.1.00,H1N1,C13,C5,4,4.0,True,,,
+gbr.2009.flu.1.00,H1N1,C14,C5,4,4.0,True,,,
+gbr.2009.flu.1.00,H1N1,C15,C5,4,4.0,True,,,
+gbr.2009.flu.1.00,H1N1,C16,C13,5,5.0,True,,,
+gbr.2009.flu.1.00,H1N1,C17,C13,5,5.0,True,,,
+gbr.2009.flu.1.00,H1N1,C18,C13,5,5.0,True,,,
+gbr.2009.flu.1.00,H1N1,C27,C7,6,6.0,True,,,
+gbr.2009.flu.1.00,H1N1,C28,C13,6,6.0,True,,,
+gbr.2009.flu.1.00,H1N1,C29,C15,6,6.0,True,,,
+gbr.2009.flu.1.00,H1N1,C30,C15,6,6.0,True,,,
+gbr.2009.flu.1.00,H1N1,C31,C15,6,6.0,True,,,
+gbr.2009.flu.1.00,H1N1,C32,C7,6,6.0,True,,,
+gbr.2009.flu.1.00,H1N1,C33,C15,7,7.0,True,,,
+gbr.2009.flu.1.00,H1N1,C38,C16,7,7.0,True,,,
+gbr.2009.flu.1.00,H1N1,C39,C14,7,7.0,True,,,
+gbr.2009.flu.1.00,H1N1,C4,,0,0.0,True,,,
+gbr.2009.flu.1.00,H1N1,C40,C30,7,7.0,True,,,
+gbr.2009.flu.1.00,H1N1,C42,C15,8,8.0,True,,,
+gbr.2009.flu.1.00,H1N1,C43,C28,8,8.0,True,,,
+gbr.2009.flu.1.00,H1N1,C44,C30,8,8.0,True,,,
+gbr.2009.flu.1.00,H1N1,C45,C14,8,8.0,True,,,
+gbr.2009.flu.1.00,H1N1,C5,C4,2,2.0,True,,,
+gbr.2009.flu.1.00,H1N1,C51,C32,9,9.0,True,,,
+gbr.2009.flu.1.00,H1N1,C52,C39,9,9.0,True,,,
+gbr.2009.flu.1.00,H1N1,C53,C38,9,9.0,True,,,
+gbr.2009.flu.1.00,H1N1,C57,C38,10,10.0,True,,,
+gbr.2009.flu.1.00,H1N1,C58,C39,10,10.0,True,,,
+gbr.2009.flu.1.00,H1N1,C59,C38,10,10.0,True,,,
+gbr.2009.flu.1.00,H1N1,C60,C51,10,10.0,True,,,
+gbr.2009.flu.1.00,H1N1,C69,C60,12,12.0,True,,,
+gbr.2009.flu.1.00,H1N1,C7,C4,3,3.0,True,,,
+gbr.2009.flu.1.00,H1N1,C8,C4,3,3.0,True,,,
+gbr.2009.flu.1.00,H1N1,C9,C4,3,3.0,True,,,
+gbr.2013.mers.1.00,MERS,P1,,1/24,734892.0,True,,male,travel from Saudi Arabia
+gbr.2013.mers.1.00,MERS,P2,P1,2/6,734905.0,True,,male,household
+gbr.2013.mers.1.00,MERS,P3,P1,2/5,734904.0,True,,female,hospital visit
+gin.2014.ebv.1.00,Ebola,P1,,7/1,735415.0,True,,,
+gin.2014.ebv.1.00,Ebola,P13,P1,7/13,735427.0,True,,,Community
+gin.2014.ebv.1.00,Ebola,P14,P1,7/21,735435.0,True,,,Hospital
+gin.2014.ebv.1.00,Ebola,P15,P1,7/17,735431.0,True,,,Community
+gin.2014.ebv.1.00,Ebola,P17,P12,8/4,735449.0,True,,,Hospital
+gin.2014.ebv.1.04,Ebola,P1,,5/11,735364.0,True,,,
+gin.2014.ebv.1.05,Ebola,P1,,3/25,735317.0,True,,,
+gin.2014.ebv.1.05,Ebola,P13,P12,4/22,735345.0,True,,,Community
+gin.2014.ebv.1.05,Ebola,P26,P13,5/10,735363.0,True,,,Community
+gin.2014.ebv.1.06,Ebola,P1,,3/12,735304.0,True,,,None
+gin.2014.ebv.1.06,Ebola,P10,P1,3/29,735321.0,True,,,Hospital
+gin.2014.ebv.1.06,Ebola,P23,P10,4/11,735334.0,True,,,Funeral
+gin.2014.ebv.1.06,Ebola,P26,P19,3/25,735317.0,True,,,Community
+gin.2014.ebv.1.06,Ebola,P32,P23,5/3,735356.0,True,,,Community
+gin.2014.ebv.1.06,Ebola,P39,P23,5/20,735373.0,True,,,Community
+gin.2014.ebv.1.06,Ebola,P50,P31,5/17,735370.0,True,,,Community
+gin.2014.ebv.1.06,Ebola,P59,P58,6/7,735391.0,True,,,Community
+hkg.2020.covid.2.00,COVID-19,P15,P13,2/1,737456.0,True,72,female,family
+ind.2018.nph.1.00,Nipah virus,P1,,5/2,736816.0,True,26,male,
+ind.2018.nph.1.00,Nipah virus,P10,P1,5/13,736827.0,True,23,female,inpatient
+ind.2018.nph.1.00,Nipah virus,P11,P1,5/16,736830.0,True,48,male,bystander
+ind.2018.nph.1.00,Nipah virus,P12,P1,5/15,736829.0,True,32,female,caregiver
+ind.2018.nph.1.00,Nipah virus,P13,P1,5/18,736832.0,True,48,female,bystander
+ind.2018.nph.1.00,Nipah virus,P14,P1,5/15,736829.0,True,52,male,bystander
+ind.2018.nph.1.00,Nipah virus,P15,P1,5/15,736829.0,True,45,male,bystander
+ind.2018.nph.1.00,Nipah virus,P16,P1,5/15,736829.0,True,58,male,father
+ind.2018.nph.1.00,Nipah virus,P17,P9,5/23,736837.0,True,75,female,inpatient
+ind.2018.nph.1.00,Nipah virus,P18,P1,5/14,736828.0,True,27,male,bystander
+ind.2018.nph.1.00,Nipah virus,P19,P1,5/17,736831.0,True,54,male,bystander
+ind.2018.nph.1.00,Nipah virus,P2,P1,5/13,736827.0,True,45,male,bystander
+ind.2018.nph.1.00,Nipah virus,P20,P2,5/23,736837.0,True,28,male,bystander
+ind.2018.nph.1.00,Nipah virus,P21,P8,5/26,736840.0,True,26,male,inpatient
+ind.2018.nph.1.00,Nipah virus,P22,P1,5/13,736827.0,True,19,female,caregiver
+ind.2018.nph.1.00,Nipah virus,P23,P1,5/19,736833.0,True,27,male,outpatient at MCH
+ind.2018.nph.1.00,Nipah virus,P3,P1,5/15,736829.0,True,100,male,inpatient
+ind.2018.nph.1.00,Nipah virus,P4,P1,5/11,736825.0,True,17,male,bystander
+ind.2018.nph.1.00,Nipah virus,P5,P1,5/12,736826.0,True,48,female,hospital staff
+ind.2018.nph.1.00,Nipah virus,P6,P1,5/13,736827.0,True,28,male,brother
+ind.2018.nph.1.00,Nipah virus,P7,P1,5/13,736827.0,True,51,female,aunt
+ind.2018.nph.1.00,Nipah virus,P8,P1,5/17,736831.0,True,50,male,inpatient
+ind.2018.nph.1.00,Nipah virus,P9,P1,5/16,736830.0,True,36,female,inpatient
+ita.1982.hepa.1.01,Hepatitis A,P1,,2/22-3/1,723598.0,False,,,
+ita.1982.hepa.1.01,Hepatitis A,P2,P1,3/22-3/29,723626.0,False,,,
+ita.1982.hepa.1.01,Hepatitis A,P3,P2,4/26-5/3,723661.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P1,,3/1-3/8,723605.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P10,P9,6/21-6/28,723717.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P11,P9,6/28-7/5,723724.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P12,P9,7/5-7/12,723731.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P13,P10,7/5-7/12,723731.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P14,P13,8/9-8/16,723766.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P15,P6,7/12-7/19,723738.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P16,P18,7/26-8/2,723752.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P17,P18,8/9-8/16,723766.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P18,P6,7/5-7/12,723731.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P2,P1,3/26-4/3,723630.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P3,P2,5/24-5/31,723689.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P4,P2,5/17-5/24,723682.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P5,P2,5/3-5/10,723668.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P6,P5,5/24-5/31,723689.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P7,P5,5/24-5/31,723689.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P8,P5,5/24-5/31,723689.0,False,,,
+ita.1982.hepa.1.02,Hepatitis A,P9,P4,6/7-6/14,723703.0,False,,,
+ita.1982.hepa.1.03,Hepatitis A,P1,,3/1-3/8,723605.0,False,,,
+ita.1982.hepa.1.03,Hepatitis A,P2,P1,3/19-3/26,723623.0,False,,,
+ita.1982.hepa.1.03,Hepatitis A,P3,P2,5/24-5/31,723689.0,False,,,
+ita.1982.hepa.1.03,Hepatitis A,P4,P2,5/17-5/24,723682.0,False,,,
+ita.1982.hepa.1.03,Hepatitis A,P5,P2,5/31-6/7,723696.0,False,,,
+ita.1982.hepa.1.03,Hepatitis A,P6,P4,6/14-6/21,723710.0,False,,,
+ita.1982.hepa.1.03,Hepatitis A,P7,P4,6/14-6/21,723710.0,False,,,
+ita.1982.hepa.1.03,Hepatitis A,P8,P5,7/12-7/19,723738.0,False,,,
+ita.1982.hepa.1.04,Hepatitis A,P1,,7/19-7/26,723745.0,False,,,
+ita.1982.hepa.1.04,Hepatitis A,P2,P1,8/23-8/30,723780.0,False,,,
+ita.1982.hepa.1.04,Hepatitis A,P3,P2,9/27-10/4,723815.0,False,,,
+ita.1982.hepa.1.04,Hepatitis A,P4,P2,10/4-10/11,723822.0,False,,,
+ita.1982.hepa.1.04,Hepatitis A,P5,P4,10/18-10/25,723836.0,False,,,
+ita.1982.hepa.1.04,Hepatitis A,P6,P3,10/11-10/18,723829.0,False,,,
+ita.1982.hepa.1.05,Hepatitis A,P1,,9/6-9/13,723794.0,False,,,
+ita.1982.hepa.1.05,Hepatitis A,P2,P1,10/11-10/18,723829.0,False,,,
+ita.1982.hepa.1.05,Hepatitis A,P3,P2,11/3-11/8,723852.0,False,,,
+ita.1982.hepa.1.05,Hepatitis A,P4,P2,11/3-11/8,723852.0,False,,,
+ita.1982.hepa.1.06,Hepatitis A,P1,,9/13-9/20,723801.0,False,,,
+ita.1982.hepa.1.06,Hepatitis A,P2,P1,10/18-10/25,723836.0,False,,,
+ita.1982.hepa.1.06,Hepatitis A,P3,P1,10/25-11/1,723843.0,False,,,
+ita.1982.hepa.1.07,Hepatitis A,P1,,10/4-10/11,723822.0,False,,,
+ita.1982.hepa.1.07,Hepatitis A,P2,P1,10/18-10/25,723836.0,False,,,
+ita.1982.hepa.1.08,Hepatitis A,P1,,7/19-7/26,723745.0,False,,,
+ita.1982.hepa.1.08,Hepatitis A,P2,P1,8/16-8/23,723773.0,False,,,
+ita.1982.hepa.1.08,Hepatitis A,P3,P2,9/6-9/13,723794.0,False,,,
+ita.1982.hepa.1.08,Hepatitis A,P4,P3,10/4-10/11,723822.0,False,,,
+ita.1982.hepa.1.09,Hepatitis A,P1,,7/26-8/2,723752.0,False,,,
+ita.1982.hepa.1.09,Hepatitis A,P2,P1,8/30-9/6,723787.0,False,,,
+jpn.2016.meas.1.00,Measles,P0,,31,31.0,True,,,index
+jpn.2016.meas.1.00,Measles,P1,P0,33,33.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P10,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P11,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P12,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P13,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P14,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P15,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P16,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P17,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P18,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P19,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P2,P0,33,33.0,True,,,Airport worker
+jpn.2016.meas.1.00,Measles,P20,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P21,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P22,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P23,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P24,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P25,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P26,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P27,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P28,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P29,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P3,P0,33,33.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P30,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P31,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P32,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P33,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P34,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P35,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P36,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P37,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P38,P2,35,35.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P39,P1,34,34.0,True,,,Household
+jpn.2016.meas.1.00,Measles,P4,P0,33,33.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P40,P1,34,34.0,True,,,Household
+jpn.2016.meas.1.00,Measles,P41,P1,34,34.0,True,,,Household
+jpn.2016.meas.1.00,Measles,P42,P1,34,34.0,True,,,Household
+jpn.2016.meas.1.00,Measles,P43,P1,35,35.0,True,,,Concert
+jpn.2016.meas.1.00,Measles,P44,P1,35,35.0,True,,,Concert
+jpn.2016.meas.1.00,Measles,P45,P1,36,36.0,True,,,Event
+jpn.2016.meas.1.00,Measles,P46,P2,35,35.0,True,,,Airport?
+jpn.2016.meas.1.00,Measles,P47,P37,36,36.0,True,,,Unknown
+jpn.2016.meas.1.00,Measles,P48,P38,37,37.0,True,,,unknown
+jpn.2016.meas.1.00,Measles,P5,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P6,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P7,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P8,P2,34,34.0,True,,,Airport
+jpn.2016.meas.1.00,Measles,P9,P2,34,34.0,True,,,Airport
+jpn.2018.meas.1.00,Measles,P1,,3/14,736767.0,True,,,
+jpn.2018.meas.1.00,Measles,P10,P1,3/25,736778.0,True,,,
+jpn.2018.meas.1.00,Measles,P11,P1,3/25,736778.0,True,,,
+jpn.2018.meas.1.00,Measles,P12,P1,4/1,736785.0,True,,,
+jpn.2018.meas.1.00,Measles,P13,P1,4/1,736785.0,True,,,
+jpn.2018.meas.1.00,Measles,P14,P1,4/5,736789.0,True,,,
+jpn.2018.meas.1.00,Measles,P2,P1,4/1,736785.0,True,,,
+jpn.2018.meas.1.00,Measles,P3,P1,4/4,736788.0,True,,,
+jpn.2018.meas.1.00,Measles,P4,P1,4/1,736785.0,True,,,
+jpn.2018.meas.1.00,Measles,P5,P1,3/26,736779.0,True,,,
+jpn.2018.meas.1.00,Measles,P6,P1,3/28,736781.0,True,,,
+jpn.2018.meas.1.00,Measles,P7,P1,3/27,736780.0,True,,,
+jpn.2018.meas.1.00,Measles,P8,P1,3/28,736781.0,True,,,
+jpn.2018.meas.1.00,Measles,P9,P1,3/28,736781.0,True,,,
+kor.2015.mers.1.00,MERS,P1,,0,0.0,True,,,
+kor.2015.mers.1.00,MERS,P10,P1,9,9.0,True,,,
+kor.2015.mers.1.00,MERS,P100,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P101,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P102,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P103,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P104,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P105,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P106,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P107,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P108,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P109,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P11,P1,9,9.0,True,,,
+kor.2015.mers.1.00,MERS,P110,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P111,P109,36,36.0,True,,,
+kor.2015.mers.1.00,MERS,P112,P110,50,50.0,True,,,
+kor.2015.mers.1.00,MERS,P113,P15,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P114,P113,35,35.0,True,,,
+kor.2015.mers.1.00,MERS,P115,P113,41,41.0,True,,,
+kor.2015.mers.1.00,MERS,P116,P15,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P117,P15,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P118,P15,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P119,P15,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P12,P1,9,9.0,True,,,
+kor.2015.mers.1.00,MERS,P120,P15,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P121,P15,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P122,P15,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P123,P15,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P124,P15,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P125,P15,23,23.0,True,,,
+kor.2015.mers.1.00,MERS,P126,P15,23,23.0,True,,,
+kor.2015.mers.1.00,MERS,P127,P15,23,23.0,True,,,
+kor.2015.mers.1.00,MERS,P128,P15,23,23.0,True,,,
+kor.2015.mers.1.00,MERS,P129,P15,23,23.0,True,,,
+kor.2015.mers.1.00,MERS,P13,P1,9,9.0,True,,,
+kor.2015.mers.1.00,MERS,P130,P15,23,23.0,True,,,
+kor.2015.mers.1.00,MERS,P131,P125,34,34.0,True,,,
+kor.2015.mers.1.00,MERS,P132,P15,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P133,P15,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P134,P15,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P135,P15,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P136,P15,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P137,P15,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P138,P15,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P139,P15,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P14,P1,9,9.0,True,,,
+kor.2015.mers.1.00,MERS,P140,P15,25,25.0,True,,,
+kor.2015.mers.1.00,MERS,P141,P15,25,25.0,True,,,
+kor.2015.mers.1.00,MERS,P142,P15,25,25.0,True,,,
+kor.2015.mers.1.00,MERS,P143,P15,25,25.0,True,,,
+kor.2015.mers.1.00,MERS,P144,P15,25,25.0,True,,,
+kor.2015.mers.1.00,MERS,P145,P15,25,25.0,True,,,
+kor.2015.mers.1.00,MERS,P146,P15,25,25.0,True,,,
+kor.2015.mers.1.00,MERS,P147,P146,28,28.0,True,,,
+kor.2015.mers.1.00,MERS,P148,P146,29,29.0,True,,,
+kor.2015.mers.1.00,MERS,P149,P146,30,30.0,True,,,
+kor.2015.mers.1.00,MERS,P15,P1,10,10.0,True,,,
+kor.2015.mers.1.00,MERS,P150,P146,30,30.0,True,,,
+kor.2015.mers.1.00,MERS,P151,P146,30,30.0,True,,,
+kor.2015.mers.1.00,MERS,P152,P146,31,31.0,True,,,
+kor.2015.mers.1.00,MERS,P153,P146,33,33.0,True,,,
+kor.2015.mers.1.00,MERS,P154,P146,33,33.0,True,,,
+kor.2015.mers.1.00,MERS,P155,P146,35,35.0,True,,,
+kor.2015.mers.1.00,MERS,P156,P146,36,36.0,True,,,
+kor.2015.mers.1.00,MERS,P157,P146,36,36.0,True,,,
+kor.2015.mers.1.00,MERS,P158,P146,40,40.0,True,,,
+kor.2015.mers.1.00,MERS,P159,P15,26,26.0,True,,,
+kor.2015.mers.1.00,MERS,P16,P1,10,10.0,True,,,
+kor.2015.mers.1.00,MERS,P160,P15,26,26.0,True,,,
+kor.2015.mers.1.00,MERS,P161,P15,26,26.0,True,,,
+kor.2015.mers.1.00,MERS,P162,P15,27,27.0,True,,,
+kor.2015.mers.1.00,MERS,P163,P162,30,30.0,True,,,
+kor.2015.mers.1.00,MERS,P164,P15,27,27.0,True,,,
+kor.2015.mers.1.00,MERS,P165,P15,27,27.0,True,,,
+kor.2015.mers.1.00,MERS,P166,P165,41,41.0,True,,,
+kor.2015.mers.1.00,MERS,P167,P165,52,52.0,True,,,
+kor.2015.mers.1.00,MERS,P168,P15,28,28.0,True,,,
+kor.2015.mers.1.00,MERS,P169,P168,38,38.0,True,,,
+kor.2015.mers.1.00,MERS,P17,P1,10,10.0,True,,,
+kor.2015.mers.1.00,MERS,P170,P168,44,44.0,True,,,
+kor.2015.mers.1.00,MERS,P171,P15,28,28.0,True,,,
+kor.2015.mers.1.00,MERS,P172,P15,28,28.0,True,,,
+kor.2015.mers.1.00,MERS,P173,P15,29,29.0,True,,,
+kor.2015.mers.1.00,MERS,P174,P15,29,29.0,True,,,
+kor.2015.mers.1.00,MERS,P175,P15,29,29.0,True,,,
+kor.2015.mers.1.00,MERS,P176,P15,30,30.0,True,,,
+kor.2015.mers.1.00,MERS,P177,P15,30,30.0,True,,,
+kor.2015.mers.1.00,MERS,P178,P15,31,31.0,True,,,
+kor.2015.mers.1.00,MERS,P179,P15,32,32.0,True,,,
+kor.2015.mers.1.00,MERS,P18,P1,11,11.0,True,,,
+kor.2015.mers.1.00,MERS,P180,P15,36,36.0,True,,,
+kor.2015.mers.1.00,MERS,P181,P180,47,47.0,True,,,
+kor.2015.mers.1.00,MERS,P182,P21,32,32.0,True,,,
+kor.2015.mers.1.00,MERS,P183,P22,27,27.0,True,,,
+kor.2015.mers.1.00,MERS,P184,P22,28,28.0,True,,,
+kor.2015.mers.1.00,MERS,P185,P12,14,14.0,True,,,
+kor.2015.mers.1.00,MERS,P186,P14,31,31.0,True,,,
+kor.2015.mers.1.00,MERS,P19,P1,11,11.0,True,,,
+kor.2015.mers.1.00,MERS,P2,P1,8,8.0,True,,,
+kor.2015.mers.1.00,MERS,P20,P1,11,11.0,True,,,
+kor.2015.mers.1.00,MERS,P21,P1,11,11.0,True,,,
+kor.2015.mers.1.00,MERS,P22,P1,11,11.0,True,,,
+kor.2015.mers.1.00,MERS,P23,P1,12,12.0,True,,,
+kor.2015.mers.1.00,MERS,P24,P1,12,12.0,True,,,
+kor.2015.mers.1.00,MERS,P25,P1,12,12.0,True,,,
+kor.2015.mers.1.00,MERS,P26,P1,14,14.0,True,,,
+kor.2015.mers.1.00,MERS,P27,P1,15,15.0,True,,,
+kor.2015.mers.1.00,MERS,P28,P1,17,17.0,True,,,
+kor.2015.mers.1.00,MERS,P29,P1,18,18.0,True,,,
+kor.2015.mers.1.00,MERS,P3,P1,8,8.0,True,,,
+kor.2015.mers.1.00,MERS,P30,P14,27,27.0,True,,,
+kor.2015.mers.1.00,MERS,P31,P15,13,13.0,True,,,
+kor.2015.mers.1.00,MERS,P32,P15,15,15.0,True,,,
+kor.2015.mers.1.00,MERS,P33,P14,15,15.0,True,,,
+kor.2015.mers.1.00,MERS,P34,P6,18,18.0,True,,,
+kor.2015.mers.1.00,MERS,P35,P15,18,18.0,True,,,
+kor.2015.mers.1.00,MERS,P36,P15,18,18.0,True,,,
+kor.2015.mers.1.00,MERS,P37,P15,18,18.0,True,,,
+kor.2015.mers.1.00,MERS,P38,P15,18,18.0,True,,,
+kor.2015.mers.1.00,MERS,P39,P15,18,18.0,True,,,
+kor.2015.mers.1.00,MERS,P4,P1,8,8.0,True,,,
+kor.2015.mers.1.00,MERS,P40,P6,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P41,P7,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P42,P14,19,19.0,True,,,
+kor.2015.mers.1.00,MERS,P43,P14,19,19.0,True,,,
+kor.2015.mers.1.00,MERS,P44,P6,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P45,P6,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P46,P8,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P47,P41,36,36.0,True,,,
+kor.2015.mers.1.00,MERS,P48,P185,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P49,P12,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P5,P1,9,9.0,True,,,
+kor.2015.mers.1.00,MERS,P50,P13,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P51,P13,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P52,P13,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P53,P13,28,28.0,True,,,
+kor.2015.mers.1.00,MERS,P54,P13,31,31.0,True,,,
+kor.2015.mers.1.00,MERS,P55,P13,32,32.0,True,,,
+kor.2015.mers.1.00,MERS,P56,P14,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P57,P14,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P58,P14,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P59,P14,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P6,P1,9,9.0,True,,,
+kor.2015.mers.1.00,MERS,P60,P14,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P61,P14,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P62,P14,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P63,P58,35,35.0,True,,,
+kor.2015.mers.1.00,MERS,P64,P62,25,25.0,True,,,
+kor.2015.mers.1.00,MERS,P65,P14,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P66,P14,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P67,P14,22,22.0,True,,,
+kor.2015.mers.1.00,MERS,P68,P67,38,38.0,True,,,
+kor.2015.mers.1.00,MERS,P69,P14,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P7,P1,9,9.0,True,,,
+kor.2015.mers.1.00,MERS,P70,P14,24,24.0,True,,,
+kor.2015.mers.1.00,MERS,P71,P14,25,25.0,True,,,
+kor.2015.mers.1.00,MERS,P72,P14,25,25.0,True,,,
+kor.2015.mers.1.00,MERS,P73,P14,23,23.0,True,,,
+kor.2015.mers.1.00,MERS,P74,P14,26,26.0,True,,,
+kor.2015.mers.1.00,MERS,P75,P14,26,26.0,True,,,
+kor.2015.mers.1.00,MERS,P76,P14,30,30.0,True,,,
+kor.2015.mers.1.00,MERS,P77,P15,19,19.0,True,,,
+kor.2015.mers.1.00,MERS,P78,P15,19,19.0,True,,,
+kor.2015.mers.1.00,MERS,P79,P15,19,19.0,True,,,
+kor.2015.mers.1.00,MERS,P8,P1,9,9.0,True,,,
+kor.2015.mers.1.00,MERS,P80,P15,19,19.0,True,,,
+kor.2015.mers.1.00,MERS,P81,P15,19,19.0,True,,,
+kor.2015.mers.1.00,MERS,P82,P15,19,19.0,True,,,
+kor.2015.mers.1.00,MERS,P83,P15,19,19.0,True,,,
+kor.2015.mers.1.00,MERS,P84,P15,19,19.0,True,,,
+kor.2015.mers.1.00,MERS,P85,P15,19,19.0,True,,,
+kor.2015.mers.1.00,MERS,P86,P84,34,34.0,True,,,
+kor.2015.mers.1.00,MERS,P87,P85,30,30.0,True,,,
+kor.2015.mers.1.00,MERS,P88,P15,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P89,P15,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P9,P1,9,9.0,True,,,
+kor.2015.mers.1.00,MERS,P90,P15,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P91,P15,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P92,P15,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P93,P15,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P94,P15,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P95,P15,20,20.0,True,,,
+kor.2015.mers.1.00,MERS,P96,P95,36,36.0,True,,,
+kor.2015.mers.1.00,MERS,P97,P15,21,21.0,True,,,
+kor.2015.mers.1.00,MERS,P98,P97,33,33.0,True,,,
+kor.2015.mers.1.00,MERS,P99,P97,35,35.0,True,,,
+kor.2015.mers.2.00,MERS,P1,,5/11,735729.0,True,,,
+kor.2015.mers.2.00,MERS,P10,P2,5/30,735748.0,True,,,
+kor.2015.mers.2.00,MERS,P100,P5,6/9,735758.0,True,,,
+kor.2015.mers.2.00,MERS,P101,P5,6/10,735759.0,True,,,
+kor.2015.mers.2.00,MERS,P102,P5,6/10,735759.0,True,,,
+kor.2015.mers.2.00,MERS,P103,P5,6/10,735759.0,True,,,
+kor.2015.mers.2.00,MERS,P104,P5,6/11,735760.0,True,,,
+kor.2015.mers.2.00,MERS,P105,P5,6/13,735762.0,True,,,
+kor.2015.mers.2.00,MERS,P106,P5,6/15,735764.0,True,,,
+kor.2015.mers.2.00,MERS,P107,P5,6/16,735765.0,True,,,
+kor.2015.mers.2.00,MERS,P108,P5,6/16,735765.0,True,,,
+kor.2015.mers.2.00,MERS,P109,P5,6/26,735775.0,True,,,
+kor.2015.mers.2.00,MERS,P11,P2,5/30,735748.0,True,,,
+kor.2015.mers.2.00,MERS,P110,P3,5/22,735740.0,True,,,
+kor.2015.mers.2.00,MERS,P111,P3,5/23,735741.0,True,,,
+kor.2015.mers.2.00,MERS,P112,P3,5/30,735748.0,True,,,
+kor.2015.mers.2.00,MERS,P113,P3,5/31,735749.0,True,,,
+kor.2015.mers.2.00,MERS,P114,P3,5/31,735749.0,True,,,
+kor.2015.mers.2.00,MERS,P115,P3,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P116,P3,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P117,P3,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P118,P3,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P119,P3,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P12,P2,5/31,735749.0,True,,,
+kor.2015.mers.2.00,MERS,P120,P3,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P121,P3,6/3,735752.0,True,,,
+kor.2015.mers.2.00,MERS,P122,P3,6/3,735752.0,True,,,
+kor.2015.mers.2.00,MERS,P123,P3,6/3,735752.0,True,,,
+kor.2015.mers.2.00,MERS,P124,P3,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P125,P3,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P126,P3,6/6,735755.0,True,,,
+kor.2015.mers.2.00,MERS,P127,P3,6/6,735755.0,True,,,
+kor.2015.mers.2.00,MERS,P128,P3,6/7,735756.0,True,,,
+kor.2015.mers.2.00,MERS,P129,P3,6/8,735757.0,True,,,
+kor.2015.mers.2.00,MERS,P13,P2,5/31,735749.0,True,,,
+kor.2015.mers.2.00,MERS,P130,P3,6/10,735759.0,True,,,
+kor.2015.mers.2.00,MERS,P131,P3,6/11,735760.0,True,,,
+kor.2015.mers.2.00,MERS,P132,P121,6/5,735754.0,True,,,
+kor.2015.mers.2.00,MERS,P133,P123,6/15,735764.0,True,,,
+kor.2015.mers.2.00,MERS,P134,P120,6/12,735761.0,True,,,
+kor.2015.mers.2.00,MERS,P135,P4,5/29,735747.0,True,,,
+kor.2015.mers.2.00,MERS,P136,P4,5/31,735749.0,True,,,
+kor.2015.mers.2.00,MERS,P137,P4,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P138,P4,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P139,P4,6/7,735756.0,True,,,
+kor.2015.mers.2.00,MERS,P14,P2,5/31,735749.0,True,,,
+kor.2015.mers.2.00,MERS,P140,P4,6/8,735757.0,True,,,
+kor.2015.mers.2.00,MERS,P141,P4,6/8,735757.0,True,,,
+kor.2015.mers.2.00,MERS,P142,P4,6/11,735760.0,True,,,
+kor.2015.mers.2.00,MERS,P143,P4,6/13,735762.0,True,,,
+kor.2015.mers.2.00,MERS,P144,P136,6/10,735759.0,True,,,
+kor.2015.mers.2.00,MERS,P145,P144,6/16,735765.0,True,,,
+kor.2015.mers.2.00,MERS,P146,P136,6/16,735765.0,True,,,
+kor.2015.mers.2.00,MERS,P147,P141,6/21,735770.0,True,,,
+kor.2015.mers.2.00,MERS,P148,P141,7/2,735781.0,True,,,
+kor.2015.mers.2.00,MERS,P149,P1,5/19,735737.0,True,,,
+kor.2015.mers.2.00,MERS,P15,P2,5/31,735749.0,True,,,
+kor.2015.mers.2.00,MERS,P150,P1,5/20,735738.0,True,,,
+kor.2015.mers.2.00,MERS,P151,P150,5/23,735741.0,True,,,
+kor.2015.mers.2.00,MERS,P152,P1,5/20,735738.0,True,,,
+kor.2015.mers.2.00,MERS,P153,P1,5/20,735738.0,True,,,
+kor.2015.mers.2.00,MERS,P154,P1,5/20,735738.0,True,,,
+kor.2015.mers.2.00,MERS,P155,P1,5/21,735739.0,True,,,
+kor.2015.mers.2.00,MERS,P156,P1,5/21,735739.0,True,,,
+kor.2015.mers.2.00,MERS,P157,P1,5/21,735739.0,True,,,
+kor.2015.mers.2.00,MERS,P158,P1,5/21,735739.0,True,,,
+kor.2015.mers.2.00,MERS,P159,P1,5/22,735740.0,True,,,
+kor.2015.mers.2.00,MERS,P16,P2,5/31,735749.0,True,,,
+kor.2015.mers.2.00,MERS,P160,P1,5/23,735741.0,True,,,
+kor.2015.mers.2.00,MERS,P161,P1,5/23,735741.0,True,,,
+kor.2015.mers.2.00,MERS,P162,P1,5/24,735742.0,True,,,
+kor.2015.mers.2.00,MERS,P163,P1,5/25,735743.0,True,,,
+kor.2015.mers.2.00,MERS,P164,P1,5/25,735743.0,True,,,
+kor.2015.mers.2.00,MERS,P165,P1,5/25,735743.0,True,,,
+kor.2015.mers.2.00,MERS,P166,P1,5/25,735743.0,True,,,
+kor.2015.mers.2.00,MERS,P167,P1,5/26,735744.0,True,,,
+kor.2015.mers.2.00,MERS,P168,P1,5/26,735744.0,True,,,
+kor.2015.mers.2.00,MERS,P169,P1,5/27,735745.0,True,,,
+kor.2015.mers.2.00,MERS,P17,P2,5/31,735749.0,True,,,
+kor.2015.mers.2.00,MERS,P170,P1,5/27,735745.0,True,,,
+kor.2015.mers.2.00,MERS,P171,P1,5/28,735746.0,True,,,
+kor.2015.mers.2.00,MERS,P172,P1,5/28,735746.0,True,,,
+kor.2015.mers.2.00,MERS,P173,P1,5/29,735747.0,True,,,
+kor.2015.mers.2.00,MERS,P174,P1,5/29,735747.0,True,,,
+kor.2015.mers.2.00,MERS,P175,P1,5/30,735748.0,True,,,
+kor.2015.mers.2.00,MERS,P176,P1,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P177,P1,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P178,P1,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P179,P1,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P18,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P180,P159,6/12,735761.0,True,,,
+kor.2015.mers.2.00,MERS,P181,P162,6/6,735755.0,True,,,
+kor.2015.mers.2.00,MERS,P182,P162,6/8,735757.0,True,,,
+kor.2015.mers.2.00,MERS,P183,P1,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P19,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P2,P1,5/20,735738.0,True,,,
+kor.2015.mers.2.00,MERS,P20,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P21,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P22,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P23,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P24,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P25,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P26,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P27,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P28,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P29,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P3,P1,5/20,735738.0,True,,,
+kor.2015.mers.2.00,MERS,P30,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P31,P2,6/1,735750.0,True,,,
+kor.2015.mers.2.00,MERS,P32,P2,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P33,P2,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P34,P2,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P35,P2,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P36,P2,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P37,P2,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P38,P2,6/2,735751.0,True,,,
+kor.2015.mers.2.00,MERS,P39,P2,6/3,735752.0,True,,,
+kor.2015.mers.2.00,MERS,P4,P1,5/24,735742.0,True,,,
+kor.2015.mers.2.00,MERS,P40,P2,6/3,735752.0,True,,,
+kor.2015.mers.2.00,MERS,P41,P2,6/3,735752.0,True,,,
+kor.2015.mers.2.00,MERS,P42,P2,6/3,735752.0,True,,,
+kor.2015.mers.2.00,MERS,P43,P2,6/3,735752.0,True,,,
+kor.2015.mers.2.00,MERS,P44,P2,6/3,735752.0,True,,,
+kor.2015.mers.2.00,MERS,P45,P2,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P46,P2,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P47,P2,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P48,P2,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P49,P2,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P5,P2,6/6,735755.0,True,,,
+kor.2015.mers.2.00,MERS,P50,P2,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P51,P2,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P52,P2,6/4,735753.0,True,,,
+kor.2015.mers.2.00,MERS,P53,P2,6/5,735754.0,True,,,
+kor.2015.mers.2.00,MERS,P54,P2,6/5,735754.0,True,,,
+kor.2015.mers.2.00,MERS,P55,P2,6/5,735754.0,True,,,
+kor.2015.mers.2.00,MERS,P56,P2,6/5,735754.0,True,,,
+kor.2015.mers.2.00,MERS,P57,P2,6/5,735754.0,True,,,
+kor.2015.mers.2.00,MERS,P58,P2,6/5,735754.0,True,,,
+kor.2015.mers.2.00,MERS,P59,P2,6/5,735754.0,True,,,
+kor.2015.mers.2.00,MERS,P6,P2,5/27,735745.0,True,,,
+kor.2015.mers.2.00,MERS,P60,P2,6/5,735754.0,True,,,
+kor.2015.mers.2.00,MERS,P61,P2,6/5,735754.0,True,,,
+kor.2015.mers.2.00,MERS,P62,P2,6/6,735755.0,True,,,
+kor.2015.mers.2.00,MERS,P63,P2,6/6,735755.0,True,,,
+kor.2015.mers.2.00,MERS,P64,P2,6/6,735755.0,True,,,
+kor.2015.mers.2.00,MERS,P65,P2,6/6,735755.0,True,,,
+kor.2015.mers.2.00,MERS,P66,P2,6/6,735755.0,True,,,
+kor.2015.mers.2.00,MERS,P67,P2,6/6,735755.0,True,,,
+kor.2015.mers.2.00,MERS,P68,P2,6/7,735756.0,True,,,
+kor.2015.mers.2.00,MERS,P69,P2,6/7,735756.0,True,,,
+kor.2015.mers.2.00,MERS,P7,P2,5/30,735748.0,True,,,
+kor.2015.mers.2.00,MERS,P70,P2,6/8,735757.0,True,,,
+kor.2015.mers.2.00,MERS,P71,P2,6/8,735757.0,True,,,
+kor.2015.mers.2.00,MERS,P72,P2,6/9,735758.0,True,,,
+kor.2015.mers.2.00,MERS,P73,P2,6/10,735759.0,True,,,
+kor.2015.mers.2.00,MERS,P74,P2,6/10,735759.0,True,,,
+kor.2015.mers.2.00,MERS,P75,P2,6/10,735759.0,True,,,
+kor.2015.mers.2.00,MERS,P76,P2,6/10,735759.0,True,,,
+kor.2015.mers.2.00,MERS,P77,P2,6/11,735760.0,True,,,
+kor.2015.mers.2.00,MERS,P78,P2,6/11,735760.0,True,,,
+kor.2015.mers.2.00,MERS,P79,P2,6/12,735761.0,True,,,
+kor.2015.mers.2.00,MERS,P8,P2,5/30,735748.0,True,,,
+kor.2015.mers.2.00,MERS,P80,P2,6/12,735761.0,True,,,
+kor.2015.mers.2.00,MERS,P81,P2,6/15,735764.0,True,,,
+kor.2015.mers.2.00,MERS,P82,P2,6/7,735756.0,True,,,
+kor.2015.mers.2.00,MERS,P83,P2,6/3,735752.0,True,,,
+kor.2015.mers.2.00,MERS,P84,P2,6/9,735758.0,True,,,
+kor.2015.mers.2.00,MERS,P85,P2,6/8,735757.0,True,,,
+kor.2015.mers.2.00,MERS,P86,P2,6/22,735771.0,True,,,
+kor.2015.mers.2.00,MERS,P87,P2,6/23,735772.0,True,,,
+kor.2015.mers.2.00,MERS,P88,P2,6/30,735779.0,True,,,
+kor.2015.mers.2.00,MERS,P89,P2,7/2,735781.0,True,,,
+kor.2015.mers.2.00,MERS,P9,P2,5/30,735748.0,True,,,
+kor.2015.mers.2.00,MERS,P90,P85,6/19,735768.0,True,,,
+kor.2015.mers.2.00,MERS,P91,P85,6/23,735772.0,True,,,
+kor.2015.mers.2.00,MERS,P92,P84,6/21,735770.0,True,,,
+kor.2015.mers.2.00,MERS,P93,P84,6/15,735764.0,True,,,
+kor.2015.mers.2.00,MERS,P94,P83,6/16,735765.0,True,,,
+kor.2015.mers.2.00,MERS,P95,P82,6/14,735763.0,True,,,
+kor.2015.mers.2.00,MERS,P96,P18,6/16,735765.0,True,,,
+kor.2015.mers.2.00,MERS,P97,P2,6/13,735762.0,True,,,
+kor.2015.mers.2.00,MERS,P98,P2,6/13,735762.0,True,,,
+kor.2015.mers.2.00,MERS,P99,P5,6/8,735757.0,True,,,
+kor.2020.covid.1.00,COVID-19,I,,1/22,737446.0,True,54,male,
+kor.2020.covid.2.00,COVID-19,P1,,2/1,737456.0,True,,male,work in Wuhan
+kor.2020.covid.2.00,COVID-19,P2,P1,2/5,737460.0,True,,female,household
+kor.2020.covid.2.00,COVID-19,P3,P2,2/18,737473.0,True,,female,household
+kor.2020.covid.3.00,COVID-19,P10,P6,1/29,737453.0,True,54,female,household
+kor.2020.covid.3.00,COVID-19,P11,P6,1/30,737454.0,True,25,male,household
+kor.2020.covid.3.00,COVID-19,P21,P6,1/30,737454.0,True,59,female,church
+kor.2020.covid.3.00,COVID-19,P3,,1/22,737446.0,True,54,male,travel from Wuhan
+kor.2020.covid.3.00,COVID-19,P6,P3,1/26,737450.0,True,55,male,shared meal
+kor.2020.covid.3.01,COVID-19,P5,,1/26,737450.0,True,33,male,travel from Wuhan
+kor.2020.covid.3.01,COVID-19,P9,P5,1/30,737454.0,True,28,female,acquaintance
+kor.2020.covid.3.02,COVID-19,P12,,1/20,737444.0,True,49,male,travel from Japan
+kor.2020.covid.3.02,COVID-19,P14,P12,1/29,737453.0,True,40,female,household
+kor.2020.covid.3.03,COVID-19,P15,,2/1,737456.0,True,43,male,travel from Wuhan
+kor.2020.covid.3.03,COVID-19,P20,P15,2/4,737459.0,True,41,female,family
+kor.2020.covid.3.04,COVID-19,P16,,1/25,737449.0,True,42,female,travel to Thailand
+kor.2020.covid.3.05,COVID-19,P25,P27,2/6,737461.0,True,75,female,
+kor.2020.covid.3.05,COVID-19,P26,P27,2/8,737463.0,True,51,male,household
+kor.2020.covid.3.05,COVID-19,P27,,1/24,737448.0,True,37,female,travel from Guangdong
+kor.2020.covid.5.00,COVID-19,A,,2/19,737474.0,True,,,fitness instructor workshop
+kor.2020.covid.5.00,COVID-19,P1,A,2/20,737475.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P10,A,2/23,737478.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P11,A,2/24,737479.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P12,A,2/24,737479.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P13,A,2/24,737479.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P14,A,2/24,737479.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P15,P7,2/25,737480.0,True,,,family
+kor.2020.covid.5.00,COVID-19,P16,P10,2/25,737480.0,True,,,family
+kor.2020.covid.5.00,COVID-19,P17,P6,2/25,737480.0,True,,,coworker
+kor.2020.covid.5.00,COVID-19,P18,A,2/26,737481.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P19,A,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P2,A,2/21,737476.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P20,A,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P21,A,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P22,P21,2/27,737482.0,True,,,coworker
+kor.2020.covid.5.00,COVID-19,P23,A,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P24,P6,2/27,737482.0,True,,,family
+kor.2020.covid.5.00,COVID-19,P25,A,2/28,737483.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P26,A,2/28,737483.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P27,A,2/28,737483.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P28,A,2/28,737483.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P29,A,2/28,737483.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P3,A,2/21,737476.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P30,P8,2/29,737484.0,True,,,family
+kor.2020.covid.5.00,COVID-19,P31,A,2/29,737484.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P32,P23,3/1,737485.0,True,,,family
+kor.2020.covid.5.00,COVID-19,P33,P12,3/2,737486.0,True,,,family
+kor.2020.covid.5.00,COVID-19,P34,P17,3/2,737486.0,True,,,family
+kor.2020.covid.5.00,COVID-19,P35,P7,3/4,737488.0,True,,,family
+kor.2020.covid.5.00,COVID-19,P36,P7,3/4,737488.0,True,,,family
+kor.2020.covid.5.00,COVID-19,P37,P26,3/5,737489.0,True,,,family
+kor.2020.covid.5.00,COVID-19,P4,A,2/22,737477.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P5,A,2/22,737477.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P6,A,2/22,737477.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P7,A,2/23,737478.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P8,A,2/23,737478.0,True,,,fitness class
+kor.2020.covid.5.00,COVID-19,P9,A,2/23,737478.0,True,,,family
+kor.2020.covid.5.01,COVID-19,B,,2/20,737475.0,True,,,fitness instructor workshop
+kor.2020.covid.5.01,COVID-19,C,B,2/24,737479.0,True,,,coworker
+kor.2020.covid.5.01,COVID-19,P38,B,2/22,737477.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P39,B,2/22,737477.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P40,B,2/22,737477.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P41,B,2/23,737478.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P42,B,2/23,737478.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P43,B,2/23,737478.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P44,B,2/23,737478.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P45,P40,2/23,737478.0,True,,,coworker
+kor.2020.covid.5.01,COVID-19,P46,B,2/24,737479.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P47,B,2/24,737479.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P48,B,2/24,737479.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P49,B,2/24,737479.0,True,,,coworker or acquaintance
+kor.2020.covid.5.01,COVID-19,P50,P46,2/25,737480.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P51,B,2/25,737480.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P52,B,2/25,737480.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P53,P40,2/25,737480.0,True,,,coworker
+kor.2020.covid.5.01,COVID-19,P54,P40,2/25,737480.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P56,B,2/26,737481.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P57,B,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P58,P38,2/27,737482.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P59,B,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P60,B,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P61,B,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P62,B,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P63,P49,2/27,737482.0,True,,,acquaintance
+kor.2020.covid.5.01,COVID-19,P64,B,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P65,B,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P66,B,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P67,P53,2/27,737482.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P68,P53,2/27,737482.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P69,P81,2/27,737482.0,True,,,acquaintance
+kor.2020.covid.5.01,COVID-19,P70,B,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P71,B,2/28,737483.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P72,P43,2/28,737483.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P73,B,2/28,737483.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P74,P81,2/28,737483.0,True,,,acquaintance
+kor.2020.covid.5.01,COVID-19,P75,P48,2/29,737484.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P76,P62,2/29,737484.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P77,P52,2/29,737484.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P78,P65,2/29,737484.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P79,P65,2/29,737484.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P80,B,2/29,737484.0,True,,,fitness class
+kor.2020.covid.5.01,COVID-19,P81,P40,2/29,737484.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P82,P40,2/29,737484.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P84,P80,3/1,737485.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P85,P80,3/1,737485.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P86,P64,3/3,737487.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P87,P81,3/2,737486.0,True,,,acquaintance
+kor.2020.covid.5.01,COVID-19,P88,P45,3/2,737486.0,True,,,family
+kor.2020.covid.5.01,COVID-19,P90,C,3/5,737489.0,True,,,family
+kor.2020.covid.5.02,COVID-19,D,,2/29,737484.0,True,,,fitness instructor workshop
+kor.2020.covid.5.02,COVID-19,P55,D,2/25,737480.0,True,,,family
+kor.2020.covid.5.02,COVID-19,P83,D,2/29,737484.0,True,,,family
+kor.2020.covid.5.02,COVID-19,P89,D,3/2,737486.0,True,,,family
+kor.2020.covid.5.02,COVID-19,P91,P93,3/1,737485.0,True,,,acquaintance
+kor.2020.covid.5.02,COVID-19,P92,D,3/4,737488.0,True,,,fitness class
+kor.2020.covid.5.02,COVID-19,P93,D,3/5,737489.0,True,,,fitness class and acquaintance
+kor.2020.covid.5.02,COVID-19,P94,P93,3/6,737490.0,True,,,family
+kor.2020.covid.5.02,COVID-19,P95,P91,3/6,737490.0,True,,,family
+kor.2020.covid.5.02,COVID-19,P96,P91,3/6,737490.0,True,,,family
+kor.2020.covid.5.02,COVID-19,P97,D,3/7,737491.0,True,,,fitness class
+kor.2020.covid.5.02,COVID-19,P98,P93,3/8,737492.0,True,,,family
+kor.2020.covid.5.02,COVID-19,P99,D,3/9,737493.0,True,,,fitness class
+kor.2020.covid.5.03,COVID-19,F,,2/20,737475.0,True,,,fitness instructor workshop
+kor.2020.covid.5.03,COVID-19,P100,F,2/22,737477.0,True,,,fitness class
+kor.2020.covid.5.03,COVID-19,P101,F,2/22,737477.0,True,,,fitness class
+kor.2020.covid.5.03,COVID-19,P102,F,2/27,737482.0,True,,,fitness class
+kor.2020.covid.5.03,COVID-19,P103,F,3/1,737485.0,True,,,fitness class
+kor.2020.covid.5.03,COVID-19,P104,P105,3/4,737488.0,True,,,family
+kor.2020.covid.5.03,COVID-19,P105,P100,3/9,737493.0,True,,,coworker
+kor.2020.covid.5.03,COVID-19,P106,P100,3/9,737493.0,True,,,coworker
+lbr.2015.ebv.1.00,Ebola,Individual A,Individual B,11/13/15,735915.0,True,15,male,Family contact
+lbr.2015.ebv.1.00,Ebola,Individual B,Individual D,11/(1 or 12)/15,735903.0,False,40,male,Family contact
+lbr.2015.ebv.1.00,Ebola,Individual C,Individual B,11/15/15,735917.0,True,8,male,Family contact
+lbr.2015.ebv.1.00,Ebola,Individual H,Individual X,7/26/14,735440.0,True,32,male,Hospital contact
+lbr.2015.ebv.1.00,Ebola,Individual I,Individual G,9/6/14,735482.0,True,28,female,Family contact
+lbr.2015.ebv.1.00,Ebola,Individual J,Individual I,9/12/14,735488.0,True,7,male,Family contact
+mdg.1957.plg.1.00,Pneumonic plague,P0,,0,0.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P1,P0,5,5.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P10,P3,11,11.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P11,P3,11,11.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P12,P4,14,14.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P13,P10,14,14.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P14,P7,16,16.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P15,P7,17,17.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P16,P15,20,20.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P17,P13,17,17.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P18,P13,20,20.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P19,P13,20,20.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P2,P0,7,7.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P20,P13,21,21.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P21,P14,21,21.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P22,P14,25,25.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P23,P12,25,25.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P24,P20,27,27.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P25,P21,29,29.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P26,P21,29,29.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P27,P21,29,29.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P28,P21,28,28.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P29,P21,28,28.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P3,P0,6,6.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P30,P21,30,30.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P31,P22,29,29.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P32,P8,30,30.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P33,P16,30,30.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P34,P30,35,35.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P35,P30,35,35.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P36,P30,35,35.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P37,P30,35,35.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P38,P24,32,32.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P39,P38,34,34.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P4,P3,10,10.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P40,P38,40,40.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P5,P3,10,10.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P6,P2,10,10.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P7,P2,10,10.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P8,P6,11,11.0,True,,,
+mdg.1957.plg.1.00,Pneumonic plague,P9,P3,11,11.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 1,Patient 0,8/3,735448.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 10,Patient 0,8/10,735455.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 11,Patient 0,8/15,735460.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 12,Patient 16,8/20,735465.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 13,Patient 18,9/1,735477.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 14,Patient 13,8/27,735472.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 15,Patient 13,8/25,735470.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 2,Patient 0,8/4,735449.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 3,Patient 0,8/4,735449.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 4,Patient 0,8/5,735450.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 5,Patient 0,8/5,735450.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 6,Patient 0,8/6,735451.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 7,Patient 0,8/6,735451.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 8,Patient 0,8/6,735451.0,True,,,
+nga.2014.ebv.3.00,Ebola,Patient 9,Patient 0,8/6,735451.0,True,,,
+nld.1951.spx.1.00,Smallpox,P10,P6,3/19/1951,712300.0,True,37,male,Medical/religious
+nld.1951.spx.1.00,Smallpox,P11,P6,3/15/1951,712296.0,True,40,male,Family/household
+nld.1951.spx.1.00,Smallpox,P12,P6,3/15/1951,712296.0,True,36,male,Family/household
+nld.1951.spx.1.00,Smallpox,P13,P6,3/15/1951,712296.0,True,20,female,Family/household
+nld.1951.spx.1.00,Smallpox,P14,P13,4/8/1951,712320.0,True,21,female,Family/Household
+nld.1951.spx.1.00,Smallpox,P15,P13,4/2/1951,712314.0,True,46,female,Family/Household
+nld.1951.spx.1.00,Smallpox,P16,P13,4/2/1951,712314.0,True,70,female,Family/Household
+nld.1951.spx.1.00,Smallpox,P17,P13,4/12/1951,712324.0,True,unknown,female,Family/Household
+nld.1951.spx.1.00,Smallpox,P18,P13,4/14/1951,712326.0,True,49,female,Medical/religious
+nld.1951.spx.1.00,Smallpox,P19,P13,4/12/1951,712324.0,True,24,male,Family/household
+nld.1951.spx.1.00,Smallpox,P2,P1,2/27/1951,712280.0,True,49,female,Family/household
+nld.1951.spx.1.00,Smallpox,P20,P13,4/29/1951,712341.0,True,57,male,Family/household
+nld.1951.spx.1.00,Smallpox,P21,P13,4/10/1951,712322.0,True,59,male,Family/household
+nld.1951.spx.1.00,Smallpox,P22,P13,4/10/1951,712322.0,True,59,female,Family/household
+nld.1951.spx.1.00,Smallpox,P23,P22,4/28/1951,712340.0,True,24,female,Family/household
+nld.1951.spx.1.00,Smallpox,P24,P13,4/6/1951,712318.0,True,34,male,Friend/neighbor
+nld.1951.spx.1.00,Smallpox,P25,P24,4/19/1951,712331.0,True,40,male,Family/household
+nld.1951.spx.1.00,Smallpox,P26,P24,4/19/1951,712331.0,True,36,female,Family/household
+nld.1951.spx.1.00,Smallpox,P27,P24,4/19/1951,712331.0,True,31,male,Family/household
+nld.1951.spx.1.00,Smallpox,P28,P24,4/19/1951,712331.0,True,30,female,Family/household
+nld.1951.spx.1.00,Smallpox,P29,P24,4/19/1951,712331.0,True,38,female,Family/household
+nld.1951.spx.1.00,Smallpox,P3,P1,3/7/1951,712288.0,True,47,male,Friend/neighbor
+nld.1951.spx.1.00,Smallpox,P30,P21,4/17/1951,712329.0,True,70,female,Work
+nld.1951.spx.1.00,Smallpox,P31,P30,5/6/1951,712348.0,True,unknown,female,Family/household
+nld.1951.spx.1.00,Smallpox,P32,P13,4/10/1951,712322.0,True,49,female,Friend/neighbor
+nld.1951.spx.1.00,Smallpox,P33,P13,4/21/1951,712333.0,True,28,female,Friend/neighbor
+nld.1951.spx.1.00,Smallpox,P35,P6,4/1/1951,712313.0,True,76,male,Friend/neighbor
+nld.1951.spx.1.00,Smallpox,P36,P35,4/12/1951,712324.0,True,unknown,female,Family/household
+nld.1951.spx.1.00,Smallpox,P37,P35,4/16/1951,712328.0,True,39,female,Friend/neighbor
+nld.1951.spx.1.00,Smallpox,P38,P37,4/15/1951,712327.0,True,36,male,Friend/neighbor
+nld.1951.spx.1.00,Smallpox,P39,P35,4/14/1951,712326.0,True,71,female,Family/household
+nld.1951.spx.1.00,Smallpox,P4,P3,3/26/1951,712307.0,True,38,male,Family/household
+nld.1951.spx.1.00,Smallpox,P40,P35,4/12/1951,712324.0,True,26,female,Family/household
+nld.1951.spx.1.00,Smallpox,P41,P35,4/14/1951,712326.0,True,62,female,Medical/religious
+nld.1951.spx.1.00,Smallpox,P42,P35,4/14/1951,712326.0,True,61,female,Medical/religious
+nld.1951.spx.1.00,Smallpox,P43,P35,4/14/1951,712326.0,True,39,male,Family/household
+nld.1951.spx.1.00,Smallpox,P44,P35,4/20/1951,712332.0,True,62,male,Family/household
+nld.1951.spx.1.00,Smallpox,P45,P35,4/22/1951,712334.0,True,57,male,Friend/neighbor
+nld.1951.spx.1.00,Smallpox,P46,P35,4/26/1951,712338.0,True,39,male,Work
+nld.1951.spx.1.00,Smallpox,P47,P35,4/25/1951,712337.0,True,16,male,Work
+nld.1951.spx.1.00,Smallpox,P48,P35,4/25/1951,712337.0,True,unknown,male,Work
+nld.1951.spx.1.00,Smallpox,P49,P35,4/24/1951,712336.0,True,28,female,Work
+nld.1951.spx.1.00,Smallpox,P5,P4,4/13/1951,712325.0,True,38,female,Family/household
+nld.1951.spx.1.00,Smallpox,P6,P1,3/3/1951,712284.0,True,40,male,Friend/neighbor
+nld.1951.spx.1.00,Smallpox,P7,P6,3/19/1951,712300.0,True,37,male,Family/hosuehold
+nld.1951.spx.1.00,Smallpox,P8,P7,3/30/1951,712311.0,True,38,female,Family/household
+nld.1951.spx.1.00,Smallpox,P9,P7,3/30/1951,712311.0,True,10,male,Family/household
+nld.1951.spx.1.00,Smallpox,P9a,P7,3/30/1951,712311.0,True,8,female,Family/household
+nld.1951.spx.1.00,Smallpox,P9b,P7,3/30/1951,712311.0,True,2,male,Family/household
+nld.2008.nrv.1.00,Norovirus,P1,,1,1.0,True,,,Visitor
+nld.2008.nrv.1.00,Norovirus,P10,P9,13,13.0,True,,,Ward D
+nld.2008.nrv.1.00,Norovirus,P11,P17,9,9.0,True,,,Ward C
+nld.2008.nrv.1.00,Norovirus,P12,P11,11,11.0,True,,,Ward C
+nld.2008.nrv.1.00,Norovirus,P13,P11,11,11.0,True,,,"Healthcare worker, Ward C"
+nld.2008.nrv.1.00,Norovirus,P14,P11,12,12.0,True,,,Ward C
+nld.2008.nrv.1.00,Norovirus,P15,P14,15,15.0,True,,,Ward C
+nld.2008.nrv.1.00,Norovirus,P16,P11,12,12.0,True,,,Ward C
+nld.2008.nrv.1.00,Norovirus,P17,P6,6,6.0,True,,,Ward C
+nld.2008.nrv.1.00,Norovirus,P2,P1,4,4.0,True,,,"Healthcare worker, Ward B"
+nld.2008.nrv.1.00,Norovirus,P3,P1,5,5.0,True,,,Ward B
+nld.2008.nrv.1.00,Norovirus,P4,P3,7,7.0,True,,,Ward B
+nld.2008.nrv.1.00,Norovirus,P5,P4,12,12.0,True,,,Ward B
+nld.2008.nrv.1.00,Norovirus,P6,P1,4,4.0,True,,,Ward B
+nld.2008.nrv.1.00,Norovirus,P7,P17,8,8.0,True,,,"Healthcare worker, Ward C"
+nld.2008.nrv.1.00,Norovirus,P8,P17,8,8.0,True,,,Ward C
+nld.2008.nrv.1.00,Norovirus,P9,P8,11,11.0,True,,,Ward C
+nld.2008.nrv.1.01,Norovirus,P1,,3,3.0,True,,,Visitor
+nld.2008.nrv.1.01,Norovirus,P10,P9,22,22.0,True,,,Ward D
+nld.2008.nrv.1.01,Norovirus,P11,P9,22,22.0,True,,,Ward D
+nld.2008.nrv.1.01,Norovirus,P12,P9,21,21.0,True,,,Ward D
+nld.2008.nrv.1.01,Norovirus,P13,P12,25,25.0,True,,,"Healthcare worker, Ward D"
+nld.2008.nrv.1.01,Norovirus,P14,P9,21,21.0,True,,,Ward A
+nld.2008.nrv.1.01,Norovirus,P15,P14,21,21.0,True,,,"Healthcare worker, Ward A"
+nld.2008.nrv.1.01,Norovirus,P16,P14,27,27.0,True,,,Ward A
+nld.2008.nrv.1.01,Norovirus,P17,P14,27,27.0,True,,,Ward A
+nld.2008.nrv.1.01,Norovirus,P18,P17,28,28.0,True,,,"Healthcare worker, Ward A"
+nld.2008.nrv.1.01,Norovirus,P19,P17,31,31.0,True,,,"Healthcare worker, Ward A"
+nld.2008.nrv.1.01,Norovirus,P2,P1,5,5.0,True,,,Ward C
+nld.2008.nrv.1.01,Norovirus,P20,P9,21,21.0,True,,,Ward A
+nld.2008.nrv.1.01,Norovirus,P21,P20,27,27.0,True,,,"Healthcare worker, Ward A"
+nld.2008.nrv.1.01,Norovirus,P22,P20,27,27.0,True,,,Ward A
+nld.2008.nrv.1.01,Norovirus,P23,P22,29,29.0,True,,,Ward A
+nld.2008.nrv.1.01,Norovirus,P24,P23,33,33.0,True,,,Ward A
+nld.2008.nrv.1.01,Norovirus,P25,P23,31,31.0,True,,,"Healthcare worker, Ward A"
+nld.2008.nrv.1.01,Norovirus,P26,P22,28,28.0,True,,,Ward A
+nld.2008.nrv.1.01,Norovirus,P27,P26,33,33.0,True,,,"Healthcare worker, Ward A"
+nld.2008.nrv.1.01,Norovirus,P28,P26,31,31.0,True,,,"Healthcare worker, Ward A"
+nld.2008.nrv.1.01,Norovirus,P3,P2,7,7.0,True,,,Ward D
+nld.2008.nrv.1.01,Norovirus,P4,P3,12,12.0,True,,,Ward D
+nld.2008.nrv.1.01,Norovirus,P5,P4,14,14.0,True,,,Ward D
+nld.2008.nrv.1.01,Norovirus,P6,P5,21,21.0,True,,,Ward D
+nld.2008.nrv.1.01,Norovirus,P7,P6,23,23.0,True,,,Ward D
+nld.2008.nrv.1.01,Norovirus,P8,P7,28,28.0,True,,,"Healthcare worker, Ward 8"
+nld.2008.nrv.1.01,Norovirus,P9,P5,20,20.0,True,,,Ward D
+nld.2010.nrv.1.00,Norovirus,P1,,2/5,733808.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P10,P4,2/11,733814.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P11,P4,2/11,733814.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P12,P5,2/18,733821.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P13,P9,2/11,733814.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P14,P13,2/14,733817.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P15,P8,2/8,733811.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P16,P15,2/10,733813.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P17,P16,2/12,733815.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P2,P1,2/6,733809.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P3,P2,2/7,733810.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P4,P2,2/9,733812.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P5,P2,2/14,733817.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P6,P2,2/6,733809.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P7,P6,2/6,733809.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P8,P6,2/8,733811.0,True,,,
+nld.2010.nrv.1.00,Norovirus,P9,P6,2/8,733811.0,True,,,
+sau.2013.mers.1.00,MERS,Patient A,,4/8,734966.0,True,56,male,Community
+sau.2013.mers.1.00,MERS,Patient C,Patient A,4/11,734969.0,True,55,male,"Ward 1, Hospital A"
+sau.2013.mers.1.00,MERS,Patient D,Patient C,4/14,734972.0,True,59,male,"Dialysis, Hospital A"
+sau.2013.mers.1.00,MERS,Patient E,Patient C,4/15,734973.0,True,24,male,"Dialysis, Hospital A"
+sau.2013.mers.1.00,MERS,Patient F,Patient C,4/16,734974.0,True,87,male,"Dialysis, Hospital A"
+sau.2013.mers.1.00,MERS,Patient G,Patient C,4/18,734976.0,True,77,male,"Dialysis, Hospital A"
+sau.2013.mers.1.00,MERS,Patient H,Patient C,4/19,734977.0,True,62,female,"Dialysis, Hospital A"
+sau.2013.mers.1.00,MERS,Patient I,Patient C,4/19,734977.0,True,58,male,"Dialysis, Hospital A"
+sau.2013.mers.1.00,MERS,Patient J,Patient C,4/19,734977.0,True,94,male," ICU, Hospital A"
+sau.2013.mers.1.00,MERS,Patient K,Patient F,4/20,734978.0,True,56,male,"Dialysis, Hospital A"
+sau.2013.mers.1.00,MERS,Patient L,Patient E,4/22,734980.0,True,56,male,"Dialysis, Hospital A"
+sau.2013.mers.1.00,MERS,Patient M,Patient G,4/23,734981.0,True,50,male,"Ward 1, Hospital A"
+sau.2013.mers.1.00,MERS,Patient N,Patient H,4/25,734983.0,True,52,female,"Ward 2, Hospital A"
+sau.2013.mers.1.00,MERS,Patient O,Patient A,4/27,734985.0,True,33,male,"ICU, Hospital A"
+sau.2013.mers.1.00,MERS,Patient P,Patient F,4/30,734988.0,True,58,female,"Dialysis, Hospital A"
+sau.2013.mers.1.00,MERS,Patient Q,Patient J,5/1,734989.0,True,48,male,"ICU, Hospital A"
+sau.2013.mers.1.00,MERS,Patient R,Patient A,5/8,734996.0,True,42,female,"ICU, Hospital A"
+sau.2013.mers.1.00,MERS,Patient S,Patient N,5/5,734993.0,True,56,male,"Ward, Hospital B"
+sau.2013.mers.1.00,MERS,Patient T,Patient Q,5/6,734994.0,True,48,male,"Dialysis, Hospital C"
+sau.2013.mers.1.00,MERS,Patient U,Patient N,4/28,734986.0,True,81,female,"Ward 2, Hospital A"
+sau.2013.mers.1.00,MERS,Patient V,Patient K,5/2,734990.0,True,45,male,"ICU, Hospital D"
+sau.2013.mers.1.00,MERS,Patient W,Patient Q,5/12,735000.0,True,56,male,"Dialysis, Hospital C"
+sau.2013.mers.1.00,MERS,Patient X,Patient G,5/4,734992.0,True,81,male,"Ward, Hospital D"
+sau.2013.mers.1.00,MERS,Patient Y,Patient X,5/5,734993.0,True,69,female,"Ward, Hospital Y"
+sau.2019.mers.1.00,MERS,P1,,1/15,737074.0,True,,,
+sau.2019.mers.1.00,MERS,P10,P1,2/1,737091.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P11,P1,2/18,737108.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P12,P1,2/3,737093.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P13,P1,2/18,737108.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P14,P1,2/3,737093.0,True,,,Household contact
+sau.2019.mers.1.00,MERS,P15,P1,2/11,737101.0,True,,,"Hospital contact, asymptomatic"
+sau.2019.mers.1.00,MERS,P16,P1,2/21,737111.0,True,,,Healthcare worker
+sau.2019.mers.1.00,MERS,P17,P1,2/16,737106.0,True,,,Healthcare worker
+sau.2019.mers.1.00,MERS,P18,P1,2/4,737094.0,True,,,Household contact
+sau.2019.mers.1.00,MERS,P19,P1,2/5,737095.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P2,P1,2/4,737094.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P20,P1,2/6,737096.0,True,,,Healthcare worker
+sau.2019.mers.1.00,MERS,P21,P1,2/8,737098.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P22,P19,2/18,737108.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P23,P2,2/6,737096.0,True,,,Healthcare worker
+sau.2019.mers.1.00,MERS,P24,P2,2/9,737099.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P25,P2,2/9,737099.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P26,P2,2/9,737099.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P27,P2,2/9,737099.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P28,P2,2/9,737099.0,True,,,Household contact
+sau.2019.mers.1.00,MERS,P29,P2,2/10,737100.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P3,P1,1/30,737089.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P30,P2,2/10,737100.0,True,,,"Healthcare worker, asymptomatic"
+sau.2019.mers.1.00,MERS,P31,P2,2/10,737100.0,True,,,"Healthcare worker, asymptomatic"
+sau.2019.mers.1.00,MERS,P32,P2,2/11,737101.0,True,,,"Hospital contact, asymptpmatic"
+sau.2019.mers.1.00,MERS,P33,P2,2/12,737102.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P34,P2,2/12,737102.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P35,P2,2/8,737098.0,True,,,"Healthcare worker, asymptomatic"
+sau.2019.mers.1.00,MERS,P36,P2,2/8,737098.0,True,,,"Healthcare worker, asymptomatic"
+sau.2019.mers.1.00,MERS,P37,P2,2/7,737097.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P38,P2,2/6,737096.0,True,,,Healthcare worker
+sau.2019.mers.1.00,MERS,P39,P2,2/6,737096.0,True,,,Healthcare worker
+sau.2019.mers.1.00,MERS,P4,P1,1/28,737087.0,True,,,Household contact
+sau.2019.mers.1.00,MERS,P40,P2,2/5,737095.0,True,,,Household contact
+sau.2019.mers.1.00,MERS,P41,P24,2/14,737104.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P5,P1,1/28,737087.0,True,,,Household contact
+sau.2019.mers.1.00,MERS,P6,P1,1/27,737086.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P7,P1,2/3,737093.0,True,,,Healthcare worker
+sau.2019.mers.1.00,MERS,P8,P1,2/3,737093.0,True,,,Hospital contact
+sau.2019.mers.1.00,MERS,P9,P1,2/1,737091.0,True,,,Household contact
+sau.2019.mers.1.01,MERS,P1,,3/2,737120.0,True,,,
+sau.2019.mers.1.01,MERS,P2,P1,3/6,737124.0,True,,,Hospital contact
+sau.2019.mers.1.01,MERS,P3,P1,2/8,737098.0,True,,,Healthcare worker
+sau.2019.mers.1.01,MERS,P4,P1,2/8,737098.0,True,,,Household contact
+sau.2019.mers.1.01,MERS,P5,P1,2/9,737099.0,True,,,Household contact
+sau.2019.mers.1.01,MERS,P6,P1,2/4,737094.0,True,,,Healthcare worker
+sau.2019.mers.1.01,MERS,P7,P1,2/4,737094.0,True,,,Healthcare worker
+sau.2019.mers.1.01,MERS,P8,P1,2/3,737093.0,True,,,Household contact
+sgp.2020.covid.1.00,COVID-19,P1,,1/29,737453.0,True,,female,contact with tourists from China
+sgp.2020.covid.1.00,COVID-19,P2,P1,2/1,737456.0,True,,male,household
+twn.2020.covid.2.00,COVID-19,P1,,1/25,737449.0,True,52,female,in Wuhan before 1/20
+twn.2020.covid.2.00,COVID-19,P2,P1,1/25,737449.0,True,50,male,household
+uga.2000.ebv.1.00,Ebola,P23,,10/5,730398.0,True,,female,Lived next to barracks
+uga.2000.ebv.1.00,Ebola,P24,P23,10/9,730402.0,True,,female,"Sister of P23, nursed her and reported contact with her vomit"
+uga.2000.ebv.1.00,Ebola,P25,P23,10/11,730404.0,True,,female,"Sister of P23, nursed her, reported contact with vomit"
+uga.2000.ebv.1.00,Ebola,P26,P24,10/15,730408.0,True,,male,"Son of P24, breastfed"
+uga.2000.ebv.1.00,Ebola,P27,P26,10/23,730416.0,True,,female,"Grandmother of P26, nursed P26, reported contact with feces and vomit"
+uga.2000.ebv.1.01,Ebola,P10,P8,9/23,730386.0,True,,female,"Mother of P8, nursed P8, reported contact with vomit and feces, prepared dead body"
+uga.2000.ebv.1.01,Ebola,P11,P8,9/24,730387.0,True,,female,"Sister of P8, nursed P8, reported contact with feces and vomit, prepared dead body"
+uga.2000.ebv.1.01,Ebola,P12,P9,9/26,730389.0,True,,female,"Aunt of P9, nursed P9, reported contact with feces and vomit"
+uga.2000.ebv.1.01,Ebola,P13,P9,9/26,730389.0,True,,unknown,"Cousin of P2 (see 1.02 tree), slept with P2, reported contact with vomit and feces"
+uga.2000.ebv.1.01,Ebola,P14,P10,10/2,730395.0,True,,female,"Daughter of P10, nursed P10, reported contact with vomit and feces"
+uga.2000.ebv.1.01,Ebola,P15,P10,10/11,730404.0,True,,female,"Niece of P10, reported direct contact with P10 during illness"
+uga.2000.ebv.1.01,Ebola,P16,P11,10/14,730407.0,True,,female,"Daughter of P11, nursed her at home and in hospital"
+uga.2000.ebv.1.01,Ebola,P17,P11,10/13,730406.0,True,,female,"Co-wife of P11, nursed her, reported contact with blood"
+uga.2000.ebv.1.01,Ebola,P18,P11,10/11,730404.0,True,,female,"Sister-in-law of P11, assisted her during delivery on 9/28"
+uga.2000.ebv.1.01,Ebola,P19,P11,10/10,730403.0,True,,female,"Aunt of P11, assisted her during delivery on 9/28"
+uga.2000.ebv.1.01,Ebola,P20,P11,10/5,730398.0,True,,male,"Son of P11, born on 9/28"
+uga.2000.ebv.1.01,Ebola,P21,P19,10/23,730416.0,True,,male,"Husband of P19, nursed P19"
+uga.2000.ebv.1.01,Ebola,P22,P12,10/17,730410.0,True,,unknown,"Cousin of P12, nursed P12, reported contact with feces"
+uga.2000.ebv.1.01,Ebola,P8,,9/12,730375.0,True,,female,Sold beer to soldiers
+uga.2000.ebv.1.01,Ebola,P9,P8,9/18,730381.0,True,,male,"Son of P8, breastfed"
+uga.2000.ebv.1.02,Ebola,P1,,9/15,730378.0,True,,female,Buried next to the house of her parents
+uga.2000.ebv.1.02,Ebola,P2,P1,9/19,730382.0,True,,male,"Son of P1, breastfed, 4 months old"
+uga.2000.ebv.1.02,Ebola,P3,P1,9/30,730393.0,True,,male,"Father-in-law of P1, nursed P1 at home and in hospital, reported contact with blood and vomit"
+uga.2000.ebv.1.02,Ebola,P4,P2,10/4,730397.0,True,,female,"Grandmother of P2, nursed P2, reported contact with feces and urine"
+uga.2000.ebv.1.02,Ebola,P5,P3,10/10,730403.0,True,,unknown,"Cousin of P3, touched P3 before and after death, but not body fluid"
+uga.2000.ebv.1.02,Ebola,P6,P3,10/14,730407.0,True,,male,"Brother of P3, nursed P3, reported contact with feces"
+uga.2000.ebv.1.02,Ebola,P7,P5,10/28,730421.0,True,,male,"Brother of P5, used blanket of P5"
+usa.1970.rub.1.00,Rubella,P1,,12/25,719521.0,True,,,Army recruit
+usa.1970.rub.1.00,Rubella,P10,P1,1/12,719539.0,True,,,Party 1?
+usa.1970.rub.1.00,Rubella,P11,P1,1/12,719539.0,True,,,Party 2?
+usa.1970.rub.1.00,Rubella,P12,P1,1/12,719539.0,True,,,Casual contact
+usa.1970.rub.1.00,Rubella,P16,P1,1/13,719540.0,True,,,Sibling
+usa.1970.rub.1.00,Rubella,P17,P1,1/13,719540.0,True,,,Party 1?
+usa.1970.rub.1.00,Rubella,P18,P1,1/13,719540.0,True,,,Party 2?
+usa.1970.rub.1.00,Rubella,P19,P1,1/13,719540.0,True,,,Party 2?
+usa.1970.rub.1.00,Rubella,P2,P1,1/10,719537.0,True,,,Sibling
+usa.1970.rub.1.00,Rubella,P20,P1,1/13,719540.0,True,,,Party 2?
+usa.1970.rub.1.00,Rubella,P21,P1,1/15,719542.0,True,,,Sibling
+usa.1970.rub.1.00,Rubella,P22,P1,1/16,719543.0,True,,,Casual contact
+usa.1970.rub.1.00,Rubella,P3,P1,1/10,719537.0,True,,,Sibling
+usa.1970.rub.1.00,Rubella,P4,P1,1/10,719537.0,True,,,Sibling
+usa.1970.rub.1.00,Rubella,P5,P1,1/10,719537.0,True,,,Casual contact
+usa.1970.rub.1.00,Rubella,P6,P1,1/11,719538.0,True,,,Sibling
+usa.1970.rub.1.00,Rubella,P7,P1,1/12,719539.0,True,,,Sibling
+usa.1970.rub.1.00,Rubella,P8,P1,1/12,719539.0,True,,,Sibling
+usa.1970.rub.1.00,Rubella,P9,P1,1/12,719539.0,True,,,Party 1?
+usa.1970.rub.1.01,Rubella,P15,,1/12,719174.0,True,,,
+usa.1970.rub.1.01,Rubella,P23,P15,1/27,719189.0,True,,,Unknown
+usa.2020.covid.2.00,COVID-19,P0,,3/7,737491.0,True,,,
+vnm.2020.covid.1.00,COVID-19,Case 10,Case 5,2/6,737461.0,True,0.25,female,visited Case 5 family
+vnm.2020.covid.1.00,COVID-19,Case 11,Case 2,2/11,737466.0,True,50,male,father of Case 2
+vnm.2020.covid.1.00,COVID-19,Case 2,,1/25,737449.0,True,23,female,travel from Wuhan
+vnm.2020.covid.1.00,COVID-19,Case 5,Case 2,2/1,737456.0,True,42,female,visited Case 2 family
+vnm.2020.covid.1.00,COVID-19,Case 6,Case 2,2/3,737458.0,True,49,female,mother of Case 2
+vnm.2020.covid.1.00,COVID-19,Case 9,Case 2,1/31,737455.0,True,55,female,visited Case 2 family
+vnm.2020.covid.2.00,COVID-19,P1,,1/17,737441.0,True,65,male,travel from Wuhan
+vnm.2020.covid.2.00,COVID-19,P2,P1,1/20,737444.0,True,27,male,shared hotel room
+vnm.2020.covid.5.00,COVID-19,P2,P1,1/30,737454.0,True,43,female,
+vnm.2020.covid.5.00,COVID-19,P3,P2,2/2,737457.0,True,0.25,female,family
