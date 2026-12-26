@@ -1,16 +1,12 @@
 # infector-bench
 
-**Who infected whom?** During an outbreak investigation, this question is
-usually answered from the dates people fell ill. This is a public benchmark
-for that task: given one case, rank everyone else in the same outbreak by how
-likely they are to have infected it.
+Benchmark for "who infected whom". You get one case from an outbreak and have
+to rank the other cases by how likely they are to be the one who infected it,
+mostly from symptom onset dates.
 
-- **1,231 ranking questions** from **80 outbreaks** and **13 diseases**
-  (COVID-19, MERS, Ebola, measles, smallpox, pneumonic plague and others)
-- A median of **39 candidates** per question, so guessing scores badly
-- Answers come from published, investigated transmission trees
-- Built-in baselines, tie-aware metrics, and a split that never trains and
-  tests on the same disease
+- 1,231 questions, 80 outbreaks, 13 diseases (MERS, COVID-19, plague, measles, Ebola...)
+- median 39 candidates per question
+- answers come from published transmission trees
 
 ## Install
 
@@ -20,43 +16,39 @@ cd infector-bench
 pip install -e .
 ```
 
-A PyPI release will follow; until then install from source as above. The
-optional `[test]` extra adds pytest.
+Not on PyPI yet. Use `pip install -e ".[test]"` if you want to run the tests.
 
-## Use it
+## Usage
+
+Write a function that gives one score per candidate, higher = more likely:
 
 ```python
-from infectorbench import load_tasks, evaluate, leave_one_disease_out
+from infectorbench import load_tasks, evaluate
 
 tasks = load_tasks()
-print(len(tasks), "questions")
 
 def my_method(task):
-    """One score per candidate; higher means more likely to be the infector."""
-    return -abs(task.gaps - 12)      # task.gaps: days from candidate to case
+    # task.gaps = days from candidate onset to case onset
+    return -abs(task.gaps - 12)
 
 print(evaluate(my_method, tasks))
 ```
 
-To check that a method transfers to a disease it has never seen:
+If your method needs training, use `leave_one_disease_out(tasks)`. It gives you
+`(disease, train, test)`, so you never test on a disease you trained on.
 
-```python
-for disease, train, test in leave_one_disease_out(tasks):
-    model = fit_my_model(train)
-    print(disease, evaluate(model, test))
-```
-
-From the command line:
+Command line:
 
 ```bash
 infectorbench summary
-infectorbench leaderboard --csv leaderboard.csv
+infectorbench leaderboard
 ```
 
-## Where the baselines stand
+The `temprior` row only shows up if you have it installed (`pip install temprior`).
 
-Every method is fitted on the other twelve diseases and scored on the one held
-out, so nothing here is fitted on the disease it is tested on.
+## Results so far
+
+Trained on 12 diseases, tested on the one left out.
 
 | Method | MRR | 95% CI | Top-1 | Top-5 |
 | --- | ---: | :---: | ---: | ---: |
@@ -67,58 +59,30 @@ out, so nothing here is fitted on the disease it is tested on.
 | Nearest earlier onset | 0.260 | 0.186 - 0.371 | 0.125 | 0.403 |
 | Random | 0.165 | 0.119 - 0.241 | 0.061 | 0.247 |
 
-Two things stand out. Timing alone gets a method roughly a quarter of the way
-to the right answer and no further, and the learned prior lands exactly where a
-single fixed 20-day gap lands. If a method is to beat this table, the evidence
-is that it will have to use something other than the onset dates.
+The learned prior and a plain "20 days before" rule come out the same here. To
+do much better you probably need more than onset dates.
 
-Reproduce the table with `infectorbench leaderboard --bootstrap`; the run
-behind it is in [`results/leaderboard.csv`](results/leaderboard.csv).
+## Notes
 
-## Scoring
-
-The score is **mean reciprocal rank**: 1 if the true infector is ranked first,
-1/2 if second, and so on. Ties are not broken arbitrarily. A method that gives
-several candidates the same score gets the average of the ranks that tie
-allows, so scoring everyone alike earns exactly what guessing is worth and no
-more. `Top-1` and `Top-5` are reported the same way.
-
-Confidence intervals resample **outbreaks**, not questions, because questions
-from one outbreak share its cases and are not independent.
-
-## What makes this hard
-
-- Onsets are noisy, and 73 of the questions have an infector whose onset is
-  the same day as the case. In 68, nobody in the outbreak fell ill earlier, so
-  a method that only looks backwards in time cannot win them.
-- Serial intervals differ by disease, so a model tuned on one disease is not
-  guaranteed to transfer. The leave-one-disease-out split measures that
-  directly.
-- Outbreaks differ in size, from 2 to 185 candidates, so a method must not
-  depend on a fixed number of candidates.
+- MRR = mean reciprocal rank. Tied scores get averaged, so giving everyone the
+  same score is just random.
+- CIs resample outbreaks, not single questions.
+- In 73 questions the infector got sick the same day as the case. In 68,
+  nobody got sick earlier, so looking only at earlier cases can't get those.
+- Outbreaks have 2 to 185 candidates.
 
 ## Data
 
-Derived from the **OutbreakTrees** database (Taube, Miller and Drake,
-*PLOS Biology* 2022), which is public domain (CC0). Each case keeps its
-outbreak, its recorded infector, its onset day, and age, sex and transmission
-context where the source gave them. See
-[`infectorbench/data/SOURCE.md`](infectorbench/data/SOURCE.md) and rebuild the
-table with `scripts/build_data.py`.
+From OutbreakTrees (CC0): Taube JC, Miller PB, Drake JM, PLOS Biology 2022,
+https://doi.org/10.1371/journal.pbio.3001685. Please cite them if you use this.
+More in [SOURCE.md](infectorbench/data/SOURCE.md). `scripts/build_data.py`
+rebuilds the table.
 
-Please cite the database in any work that uses this benchmark:
+## Adding a method
 
-> Taube JC, Miller PB, Drake JM. An open-access database of infectious disease
-> transmission trees to explore superspreader epidemiology. PLOS Biology 20(6):
-> e3001685 (2022). https://doi.org/10.1371/journal.pbio.3001685
+Add it to `infectorbench/baselines.py` and open a PR, or open an issue with your
+numbers. Don't use the recorded infector of the case you are ranking.
 
-## Contributing a method
+## License
 
-Open a pull request that adds your scorer to `infectorbench/baselines.py`, or
-just open an issue with your leaderboard output. A method may use the onset
-days, the outbreak's size, and any attribute in `cases.csv`; it must not use
-the recorded infector of the case it is ranking.
-
-## Licence
-
-MIT for the code, CC0 for the derived data table.
+Code is MIT, data table is CC0.
